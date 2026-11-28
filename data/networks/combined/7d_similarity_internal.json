@@ -1,14 +1,6 @@
 {
   "nodes": [
     {
-      "id": "BG",
-      "weight": 1
-    },
-    {
-      "id": "EE",
-      "weight": 1
-    },
-    {
       "id": "ES",
       "weight": 1
     },
@@ -19,27 +11,12 @@
   ],
   "edges": [
     {
-      "source": "BG",
-      "target": "ES",
-      "weight": 0.55
-    },
-    {
-      "source": "EE",
-      "target": "ES",
-      "weight": 0.591
-    },
-    {
-      "source": "EE",
-      "target": "PL",
-      "weight": 0.707
-    },
-    {
       "source": "ES",
       "target": "PL",
       "weight": 0.835
     }
   ],
-  "event_count": 5,
+  "event_count": 2,
   "mode": "internal",
   "method": "topic_salience_cosine_similarity_v2",
   "semantic_dimension": "salience_similarity",
