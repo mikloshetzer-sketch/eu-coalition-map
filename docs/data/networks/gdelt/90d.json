@@ -34,15 +34,15 @@
     },
     {
       "id": "FI",
-      "weight": 16.52
+      "weight": 14.32
     },
     {
       "id": "FR",
-      "weight": 121.58
+      "weight": 112.48
     },
     {
       "id": "GB",
-      "weight": 218.2
+      "weight": 209.1
     },
     {
       "id": "GR",
@@ -94,11 +94,11 @@
     },
     {
       "id": "RU",
-      "weight": 55.3
+      "weight": 53.1
     },
     {
       "id": "SE",
-      "weight": 16.9
+      "weight": 19.32
     },
     {
       "id": "TR",
@@ -110,7 +110,7 @@
     },
     {
       "id": "US",
-      "weight": 201.24
+      "weight": 203.66
     }
   ],
   "edges": [
@@ -1297,36 +1297,6 @@
     },
     {
       "source": "FI",
-      "target": "RU",
-      "weight": 2.2,
-      "interaction_weight": 2.2,
-      "interaction_count": 1,
-      "topics": {
-        "ukraine_russia": 2.2
-      },
-      "relationship_score": null,
-      "dominant_relation": "unclassified",
-      "observed_relationship_label": "unclassified",
-      "relationship_confidence": null,
-      "relationship_counts": {
-        "cooperative": 0,
-        "conflictual": 0,
-        "neutral": 0,
-        "mixed": 0,
-        "unclassified": 1
-      },
-      "classified_events": 0,
-      "unclassified_events": 1,
-      "classification_coverage": 0.0,
-      "relationship_label": "unclassified",
-      "assessed_relationship": "unclassified",
-      "evidence_status": "no_classified_evidence",
-      "evidence_level": "none",
-      "evidence_sufficient": false,
-      "directional_consistency": 0.0
-    },
-    {
-      "source": "FI",
       "target": "US",
       "weight": 14.32,
       "interaction_weight": 14.32,
@@ -1358,9 +1328,9 @@
     {
       "source": "FR",
       "target": "GB",
-      "weight": 42.95,
-      "interaction_weight": 42.95,
-      "interaction_count": 8,
+      "weight": 33.85,
+      "interaction_weight": 33.85,
+      "interaction_count": 7,
       "topics": {
         "defence": 12.65,
         "trade": 11.4,
@@ -1375,10 +1345,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 8
+        "unclassified": 7
       },
       "classified_events": 0,
-      "unclassified_events": 8,
+      "unclassified_events": 7,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -2268,12 +2238,12 @@
     {
       "source": "SE",
       "target": "US",
-      "weight": 5.2,
-      "interaction_weight": 5.2,
-      "interaction_count": 2,
+      "weight": 7.62,
+      "interaction_weight": 7.62,
+      "interaction_count": 3,
       "topics": {
-        "fiscal": 2.6,
-        "trade": 2.6
+        "trade": 5.02,
+        "fiscal": 2.6
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -2284,10 +2254,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 2
+        "unclassified": 3
       },
       "classified_events": 0,
-      "unclassified_events": 2,
+      "unclassified_events": 3,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -2297,7 +2267,7 @@
       "directional_consistency": 0.0
     }
   ],
-  "event_count": 200,
+  "event_count": 198,
   "deduplication": {
     "enabled": true,
     "method": "gdelt_id_or_url_then_source_title_date_v1",
@@ -2310,9 +2280,9 @@
     "stance_inferred": false,
     "aggregation": "event interaction weight multiplied by normalized event-level topic salience",
     "event_topic_method_counts": {
-      "equal_legacy_topic_share_fallback": 155,
-      "no_topic_evidence": 39,
-      "rule_based_topic_salience_v2": 6
+      "equal_legacy_topic_share_fallback": 156,
+      "no_topic_evidence": 38,
+      "rule_based_topic_salience_v2": 4
     },
     "legacy_fallback": "events without topic_salience/topic_scores split one unit equally across their legacy topic list",
     "note": "Topic prominence does not imply support, opposition or shared policy position."
