@@ -2,7 +2,7 @@
   "nodes": [
     {
       "id": "DE",
-      "weight": 18.0
+      "weight": 8.0
     },
     {
       "id": "DK",
@@ -18,27 +18,27 @@
     },
     {
       "id": "FR",
-      "weight": 3.0
+      "weight": 2.0
     },
     {
       "id": "GB",
-      "weight": 4.0
+      "weight": 3.0
     },
     {
       "id": "IT",
-      "weight": 2.0
+      "weight": 1.0
     },
     {
       "id": "PL",
-      "weight": 4.0
+      "weight": 3.0
     },
     {
       "id": "RU",
-      "weight": 20.0
+      "weight": 9.0
     },
     {
       "id": "SE",
-      "weight": 2.0
+      "weight": 1.0
     },
     {
       "id": "TR",
@@ -46,7 +46,7 @@
     },
     {
       "id": "UA",
-      "weight": 6.0
+      "weight": 4.0
     },
     {
       "id": "US",
@@ -57,44 +57,12 @@
     {
       "source": "DE",
       "target": "RU",
-      "weight": 13.0,
-      "interaction_weight": 13.0,
-      "interaction_count": 13,
+      "weight": 5.0,
+      "interaction_weight": 5.0,
+      "interaction_count": 5,
       "topics": {
-        "ukraine_russia": 11.366,
-        "defence": 1.532,
-        "migration": 0.102
-      },
-      "relationship_score": -1.0,
-      "dominant_relation": "conflictual",
-      "observed_relationship_label": "conflictual",
-      "relationship_confidence": 0.689,
-      "relationship_counts": {
-        "cooperative": 0,
-        "conflictual": 1,
-        "neutral": 0,
-        "mixed": 0,
-        "unclassified": 12
-      },
-      "classified_events": 1,
-      "unclassified_events": 12,
-      "classification_coverage": 0.077,
-      "relationship_label": "insufficient_evidence",
-      "assessed_relationship": "insufficient_evidence",
-      "evidence_status": "below_assessment_threshold",
-      "evidence_level": "insufficient",
-      "evidence_sufficient": false,
-      "directional_consistency": 1.0
-    },
-    {
-      "source": "DE",
-      "target": "UA",
-      "weight": 4.0,
-      "interaction_weight": 4.0,
-      "interaction_count": 4,
-      "topics": {
-        "ukraine_russia": 3.615,
-        "defence": 0.283,
+        "ukraine_russia": 4.357,
+        "defence": 0.541,
         "migration": 0.102
       },
       "relationship_score": null,
@@ -106,10 +74,42 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 4
+        "unclassified": 5
       },
       "classified_events": 0,
-      "unclassified_events": 4,
+      "unclassified_events": 5,
+      "classification_coverage": 0.0,
+      "relationship_label": "unclassified",
+      "assessed_relationship": "unclassified",
+      "evidence_status": "no_classified_evidence",
+      "evidence_level": "none",
+      "evidence_sufficient": false,
+      "directional_consistency": 0.0
+    },
+    {
+      "source": "DE",
+      "target": "UA",
+      "weight": 2.0,
+      "interaction_weight": 2.0,
+      "interaction_count": 2,
+      "topics": {
+        "ukraine_russia": 1.776,
+        "defence": 0.122,
+        "migration": 0.102
+      },
+      "relationship_score": null,
+      "dominant_relation": "unclassified",
+      "observed_relationship_label": "unclassified",
+      "relationship_confidence": null,
+      "relationship_counts": {
+        "cooperative": 0,
+        "conflictual": 0,
+        "neutral": 0,
+        "mixed": 0,
+        "unclassified": 2
+      },
+      "classified_events": 0,
+      "unclassified_events": 2,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -269,7 +269,38 @@
       "directional_consistency": 0.0
     },
     {
-      "source": "FR",
+      "source": "GB",
+      "target": "SE",
+      "weight": 1.0,
+      "interaction_weight": 1.0,
+      "interaction_count": 1,
+      "topics": {
+        "migration": 0.5,
+        "ukraine_russia": 0.5
+      },
+      "relationship_score": null,
+      "dominant_relation": "unclassified",
+      "observed_relationship_label": "unclassified",
+      "relationship_confidence": null,
+      "relationship_counts": {
+        "cooperative": 0,
+        "conflictual": 0,
+        "neutral": 0,
+        "mixed": 0,
+        "unclassified": 1
+      },
+      "classified_events": 0,
+      "unclassified_events": 1,
+      "classification_coverage": 0.0,
+      "relationship_label": "unclassified",
+      "assessed_relationship": "unclassified",
+      "evidence_status": "no_classified_evidence",
+      "evidence_level": "none",
+      "evidence_sufficient": false,
+      "directional_consistency": 0.0
+    },
+    {
+      "source": "IT",
       "target": "RU",
       "weight": 1.0,
       "interaction_weight": 1.0,
@@ -299,75 +330,13 @@
       "directional_consistency": 0.0
     },
     {
-      "source": "GB",
-      "target": "SE",
-      "weight": 2.0,
-      "interaction_weight": 2.0,
-      "interaction_count": 2,
-      "topics": {
-        "migration": 1.167,
-        "ukraine_russia": 0.5,
-        "defence": 0.333
-      },
-      "relationship_score": null,
-      "dominant_relation": "unclassified",
-      "observed_relationship_label": "unclassified",
-      "relationship_confidence": null,
-      "relationship_counts": {
-        "cooperative": 0,
-        "conflictual": 0,
-        "neutral": 0,
-        "mixed": 0,
-        "unclassified": 2
-      },
-      "classified_events": 0,
-      "unclassified_events": 2,
-      "classification_coverage": 0.0,
-      "relationship_label": "unclassified",
-      "assessed_relationship": "unclassified",
-      "evidence_status": "no_classified_evidence",
-      "evidence_level": "none",
-      "evidence_sufficient": false,
-      "directional_consistency": 0.0
-    },
-    {
-      "source": "IT",
-      "target": "RU",
-      "weight": 2.0,
-      "interaction_weight": 2.0,
-      "interaction_count": 2,
-      "topics": {
-        "ukraine_russia": 2.0
-      },
-      "relationship_score": null,
-      "dominant_relation": "unclassified",
-      "observed_relationship_label": "unclassified",
-      "relationship_confidence": null,
-      "relationship_counts": {
-        "cooperative": 0,
-        "conflictual": 0,
-        "neutral": 0,
-        "mixed": 0,
-        "unclassified": 2
-      },
-      "classified_events": 0,
-      "unclassified_events": 2,
-      "classification_coverage": 0.0,
-      "relationship_label": "unclassified",
-      "assessed_relationship": "unclassified",
-      "evidence_status": "no_classified_evidence",
-      "evidence_level": "none",
-      "evidence_sufficient": false,
-      "directional_consistency": 0.0
-    },
-    {
       "source": "PL",
       "target": "RU",
-      "weight": 2.0,
-      "interaction_weight": 2.0,
-      "interaction_count": 2,
+      "weight": 1.0,
+      "interaction_weight": 1.0,
+      "interaction_count": 1,
       "topics": {
-        "ukraine_russia": 1.878,
+        "ukraine_russia": 0.878,
         "defence": 0.122
       },
       "relationship_score": null,
@@ -379,10 +348,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 2
+        "unclassified": 1
       },
       "classified_events": 0,
-      "unclassified_events": 2,
+      "unclassified_events": 1,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -423,7 +392,7 @@
       "directional_consistency": 0.0
     }
   ],
-  "event_count": 90,
+  "event_count": 51,
   "deduplication": {
     "enabled": true,
     "method": "gdelt_id_or_url_then_source_title_date_v1",
@@ -436,8 +405,8 @@
     "stance_inferred": false,
     "aggregation": "event interaction weight multiplied by normalized event-level topic salience",
     "event_topic_method_counts": {
-      "no_topic_evidence": 7,
-      "rule_based_topic_salience_v2": 83
+      "no_topic_evidence": 6,
+      "rule_based_topic_salience_v2": 45
     },
     "legacy_fallback": "events without topic_salience/topic_scores split one unit equally across their legacy topic list",
     "note": "Topic prominence does not imply support, opposition or shared policy position."

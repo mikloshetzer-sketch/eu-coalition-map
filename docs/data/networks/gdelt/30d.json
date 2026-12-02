@@ -14,15 +14,15 @@
     },
     {
       "id": "CN",
-      "weight": 6.9
+      "weight": 8.65
     },
     {
       "id": "DE",
-      "weight": 5.1
+      "weight": 1.4
     },
     {
       "id": "DK",
-      "weight": 11.22
+      "weight": 15.22
     },
     {
       "id": "EE",
@@ -30,11 +30,11 @@
     },
     {
       "id": "ES",
-      "weight": 23.9
+      "weight": 27.9
     },
     {
       "id": "FR",
-      "weight": 15.2
+      "weight": 16.95
     },
     {
       "id": "GB",
@@ -54,7 +54,7 @@
     },
     {
       "id": "IT",
-      "weight": 17.73
+      "weight": 16.73
     },
     {
       "id": "MT",
@@ -86,7 +86,7 @@
     },
     {
       "id": "US",
-      "weight": 62.69
+      "weight": 57.99
     }
   ],
   "edges": [
@@ -302,6 +302,36 @@
     },
     {
       "source": "CN",
+      "target": "FR",
+      "weight": 1.75,
+      "interaction_weight": 1.75,
+      "interaction_count": 1,
+      "topics": {
+        "trade": 1.75
+      },
+      "relationship_score": null,
+      "dominant_relation": "unclassified",
+      "observed_relationship_label": "unclassified",
+      "relationship_confidence": null,
+      "relationship_counts": {
+        "cooperative": 0,
+        "conflictual": 0,
+        "neutral": 0,
+        "mixed": 0,
+        "unclassified": 1
+      },
+      "classified_events": 0,
+      "unclassified_events": 1,
+      "classification_coverage": 0.0,
+      "relationship_label": "unclassified",
+      "assessed_relationship": "unclassified",
+      "evidence_status": "no_classified_evidence",
+      "evidence_level": "none",
+      "evidence_sufficient": false,
+      "directional_consistency": 0.0
+    },
+    {
+      "source": "CN",
       "target": "NL",
       "weight": 1.7,
       "interaction_weight": 1.7,
@@ -333,12 +363,11 @@
     {
       "source": "DE",
       "target": "US",
-      "weight": 5.1,
-      "interaction_weight": 5.1,
-      "interaction_count": 2,
+      "weight": 1.4,
+      "interaction_weight": 1.4,
+      "interaction_count": 1,
       "topics": {
-        "defence": 3.25,
-        "ukraine_russia": 1.85
+        "defence": 1.4
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -349,10 +378,40 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 2
+        "unclassified": 1
       },
       "classified_events": 0,
-      "unclassified_events": 2,
+      "unclassified_events": 1,
+      "classification_coverage": 0.0,
+      "relationship_label": "unclassified",
+      "assessed_relationship": "unclassified",
+      "evidence_status": "no_classified_evidence",
+      "evidence_level": "none",
+      "evidence_sufficient": false,
+      "directional_consistency": 0.0
+    },
+    {
+      "source": "DK",
+      "target": "ES",
+      "weight": 4.0,
+      "interaction_weight": 4.0,
+      "interaction_count": 1,
+      "topics": {
+        "defence": 4.0
+      },
+      "relationship_score": null,
+      "dominant_relation": "unclassified",
+      "observed_relationship_label": "unclassified",
+      "relationship_confidence": null,
+      "relationship_counts": {
+        "cooperative": 0,
+        "conflictual": 0,
+        "neutral": 0,
+        "mixed": 0,
+        "unclassified": 1
+      },
+      "classified_events": 0,
+      "unclassified_events": 1,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -846,11 +905,11 @@
     {
       "source": "IT",
       "target": "US",
-      "weight": 16.46,
-      "interaction_weight": 16.46,
-      "interaction_count": 3,
+      "weight": 15.46,
+      "interaction_weight": 15.46,
+      "interaction_count": 2,
       "topics": {
-        "defence": 16.46
+        "defence": 15.46
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -861,10 +920,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 3
+        "unclassified": 2
       },
       "classified_events": 0,
-      "unclassified_events": 3,
+      "unclassified_events": 2,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",

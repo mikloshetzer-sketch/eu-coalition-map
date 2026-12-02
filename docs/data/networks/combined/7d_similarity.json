@@ -1,6 +1,22 @@
 {
   "nodes": [
     {
+      "id": "CN",
+      "weight": 1
+    },
+    {
+      "id": "DK",
+      "weight": 1
+    },
+    {
+      "id": "ES",
+      "weight": 1
+    },
+    {
+      "id": "FR",
+      "weight": 1
+    },
+    {
       "id": "SE",
       "weight": 1
     },
@@ -11,12 +27,42 @@
   ],
   "edges": [
     {
+      "source": "CN",
+      "target": "FR",
+      "weight": 1.0
+    },
+    {
+      "source": "CN",
+      "target": "SE",
+      "weight": 1.0
+    },
+    {
+      "source": "CN",
+      "target": "US",
+      "weight": 1.0
+    },
+    {
+      "source": "DK",
+      "target": "ES",
+      "weight": 1.0
+    },
+    {
+      "source": "FR",
+      "target": "SE",
+      "weight": 1.0
+    },
+    {
+      "source": "FR",
+      "target": "US",
+      "weight": 1.0
+    },
+    {
       "source": "SE",
       "target": "US",
       "weight": 1.0
     }
   ],
-  "event_count": 1,
+  "event_count": 3,
   "mode": "all",
   "method": "topic_salience_cosine_similarity_v2",
   "semantic_dimension": "salience_similarity",
