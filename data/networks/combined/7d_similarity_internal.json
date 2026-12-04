@@ -1,6 +1,10 @@
 {
   "nodes": [
     {
+      "id": "CY",
+      "weight": 1
+    },
+    {
       "id": "DK",
       "weight": 1
     },
@@ -19,6 +23,16 @@
   ],
   "edges": [
     {
+      "source": "CY",
+      "target": "DK",
+      "weight": 1.0
+    },
+    {
+      "source": "CY",
+      "target": "ES",
+      "weight": 1.0
+    },
+    {
       "source": "DK",
       "target": "ES",
       "weight": 1.0
@@ -29,7 +43,7 @@
       "weight": 1.0
     }
   ],
-  "event_count": 3,
+  "event_count": 4,
   "mode": "internal",
   "method": "topic_salience_cosine_similarity_v2",
   "semantic_dimension": "salience_similarity",

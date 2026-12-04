@@ -2,8 +2,8 @@
   "layer": "gdelt",
   "mode": "external",
   "window_days": 7,
-  "pair_count": 4,
-  "country_count": 4,
+  "pair_count": 5,
+  "country_count": 6,
   "weights": {
     "direct": 0.5,
     "similarity": 0.3,
@@ -33,11 +33,45 @@
   },
   "pairs": [
     {
-      "source": "SE",
-      "target": "US",
+      "source": "CY",
+      "target": "TR",
       "score": 100.0,
       "band": "very_high",
       "direct_score": 100.0,
+      "similarity_score": 100.0,
+      "topic_score": 100.0,
+      "direct_weight": 7.0,
+      "similarity_weight": 1.0,
+      "score_meaning": "interaction_policy_affinity",
+      "semantic_relationship_score": null,
+      "dominant_relation": "unclassified",
+      "relationship_label": "unclassified",
+      "assessed_relationship": "unclassified",
+      "observed_relationship_label": "unclassified",
+      "evidence_status": "no_classified_evidence",
+      "evidence_level": "none",
+      "evidence_sufficient": false,
+      "directional_consistency": 0.0,
+      "relationship_confidence": null,
+      "classification_coverage": 0.0,
+      "interaction_count": 1,
+      "relationship_counts": {
+        "cooperative": 0,
+        "conflictual": 0,
+        "neutral": 0,
+        "mixed": 0,
+        "unclassified": 1
+      },
+      "topics": {
+        "defence": 7.0
+      }
+    },
+    {
+      "source": "SE",
+      "target": "US",
+      "score": 67.29,
+      "band": "high",
+      "direct_score": 34.57,
       "similarity_score": 100.0,
       "topic_score": 100.0,
       "direct_weight": 2.42,
@@ -69,9 +103,9 @@
     {
       "source": "CN",
       "target": "FR",
-      "score": 86.16,
-      "band": "very_high",
-      "direct_score": 72.31,
+      "score": 62.5,
+      "band": "high",
+      "direct_score": 25.0,
       "similarity_score": 100.0,
       "topic_score": 100.0,
       "direct_weight": 1.75,
@@ -127,17 +161,69 @@
   ],
   "by_country": [
     {
-      "country": "SE",
-      "relationship_count": 2,
-      "average_score": 75.0,
-      "strongest_partner": "US",
+      "country": "CY",
+      "relationship_count": 1,
+      "average_score": 100.0,
+      "strongest_partner": "TR",
       "strongest_score": 100.0,
       "top_partners": [
         {
-          "partner": "US",
+          "partner": "TR",
           "score": 100.0,
           "band": "very_high",
           "direct_score": 100.0,
+          "similarity_score": 100.0,
+          "topic_score": 100.0,
+          "semantic_relationship_score": null,
+          "dominant_relation": "unclassified",
+          "relationship_label": "unclassified",
+          "assessed_relationship": "unclassified",
+          "observed_relationship_label": "unclassified",
+          "evidence_level": "none",
+          "evidence_sufficient": false,
+          "relationship_confidence": null,
+          "classification_coverage": 0.0
+        }
+      ]
+    },
+    {
+      "country": "TR",
+      "relationship_count": 1,
+      "average_score": 100.0,
+      "strongest_partner": "CY",
+      "strongest_score": 100.0,
+      "top_partners": [
+        {
+          "partner": "CY",
+          "score": 100.0,
+          "band": "very_high",
+          "direct_score": 100.0,
+          "similarity_score": 100.0,
+          "topic_score": 100.0,
+          "semantic_relationship_score": null,
+          "dominant_relation": "unclassified",
+          "relationship_label": "unclassified",
+          "assessed_relationship": "unclassified",
+          "observed_relationship_label": "unclassified",
+          "evidence_level": "none",
+          "evidence_sufficient": false,
+          "relationship_confidence": null,
+          "classification_coverage": 0.0
+        }
+      ]
+    },
+    {
+      "country": "SE",
+      "relationship_count": 2,
+      "average_score": 58.65,
+      "strongest_partner": "US",
+      "strongest_score": 67.29,
+      "top_partners": [
+        {
+          "partner": "US",
+          "score": 67.29,
+          "band": "high",
+          "direct_score": 34.57,
           "similarity_score": 100.0,
           "topic_score": 100.0,
           "semantic_relationship_score": null,
@@ -172,15 +258,15 @@
     {
       "country": "US",
       "relationship_count": 2,
-      "average_score": 75.0,
+      "average_score": 58.65,
       "strongest_partner": "SE",
-      "strongest_score": 100.0,
+      "strongest_score": 67.29,
       "top_partners": [
         {
           "partner": "SE",
-          "score": 100.0,
-          "band": "very_high",
-          "direct_score": 100.0,
+          "score": 67.29,
+          "band": "high",
+          "direct_score": 34.57,
           "similarity_score": 100.0,
           "topic_score": 100.0,
           "semantic_relationship_score": null,
@@ -215,15 +301,15 @@
     {
       "country": "CN",
       "relationship_count": 2,
-      "average_score": 68.08,
+      "average_score": 56.25,
       "strongest_partner": "FR",
-      "strongest_score": 86.16,
+      "strongest_score": 62.5,
       "top_partners": [
         {
           "partner": "FR",
-          "score": 86.16,
-          "band": "very_high",
-          "direct_score": 72.31,
+          "score": 62.5,
+          "band": "high",
+          "direct_score": 25.0,
           "similarity_score": 100.0,
           "topic_score": 100.0,
           "semantic_relationship_score": null,
@@ -258,15 +344,15 @@
     {
       "country": "FR",
       "relationship_count": 2,
-      "average_score": 68.08,
+      "average_score": 56.25,
       "strongest_partner": "CN",
-      "strongest_score": 86.16,
+      "strongest_score": 62.5,
       "top_partners": [
         {
           "partner": "CN",
-          "score": 86.16,
-          "band": "very_high",
-          "direct_score": 72.31,
+          "score": 62.5,
+          "band": "high",
+          "direct_score": 25.0,
           "similarity_score": 100.0,
           "topic_score": 100.0,
           "semantic_relationship_score": null,
@@ -300,7 +386,7 @@
     }
   ],
   "current": {
-    "event_count": 3,
-    "graph_event_count": 3
+    "event_count": 4,
+    "graph_event_count": 4
   }
 }
