@@ -5,6 +5,14 @@
       "weight": 1
     },
     {
+      "id": "CZ",
+      "weight": 1
+    },
+    {
+      "id": "DE",
+      "weight": 1
+    },
+    {
       "id": "DK",
       "weight": 1
     },
@@ -15,13 +23,14 @@
     {
       "id": "FR",
       "weight": 1
-    },
-    {
-      "id": "SE",
-      "weight": 1
     }
   ],
   "edges": [
+    {
+      "source": "CY",
+      "target": "DE",
+      "weight": 1.0
+    },
     {
       "source": "CY",
       "target": "DK",
@@ -33,17 +42,22 @@
       "weight": 1.0
     },
     {
-      "source": "DK",
+      "source": "DE",
+      "target": "DK",
+      "weight": 1.0
+    },
+    {
+      "source": "DE",
       "target": "ES",
       "weight": 1.0
     },
     {
-      "source": "FR",
-      "target": "SE",
+      "source": "DK",
+      "target": "ES",
       "weight": 1.0
     }
   ],
-  "event_count": 4,
+  "event_count": 5,
   "mode": "internal",
   "method": "topic_salience_cosine_similarity_v2",
   "semantic_dimension": "salience_similarity",
