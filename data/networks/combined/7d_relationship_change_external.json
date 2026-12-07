@@ -3,13 +3,13 @@
   "mode": "external",
   "window_days": 7,
   "current": {
-    "event_count": 5,
+    "event_count": 7,
     "relationship_index": {
       "layer": "combined",
       "mode": "external",
       "window_days": 7,
-      "pair_count": 6,
-      "country_count": 7,
+      "pair_count": 10,
+      "country_count": 8,
       "weights": {
         "direct": 0.5,
         "similarity": 0.3,
@@ -73,15 +73,15 @@
           }
         },
         {
-          "source": "CN",
-          "target": "FR",
-          "score": 62.5,
-          "band": "high",
-          "direct_score": 25.0,
-          "similarity_score": 100.0,
-          "topic_score": 100.0,
-          "direct_weight": 1.75,
-          "similarity_weight": 1.0,
+          "source": "NL",
+          "target": "US",
+          "score": 57.59,
+          "band": "medium",
+          "direct_score": 32.86,
+          "similarity_score": 91.2,
+          "topic_score": 69.01,
+          "direct_weight": 2.3,
+          "similarity_weight": 0.912,
           "score_meaning": "interaction_policy_affinity",
           "semantic_relationship_score": null,
           "dominant_relation": "unclassified",
@@ -103,65 +103,19 @@
             "unclassified": 1
           },
           "topics": {
-            "trade": 1.75
-          }
-        },
-        {
-          "source": "CZ",
-          "target": "US",
-          "score": 54.97,
-          "band": "medium",
-          "direct_score": 37.86,
-          "similarity_score": 81.3,
-          "topic_score": 58.24,
-          "direct_weight": 2.65,
-          "similarity_weight": 0.813,
-          "score_meaning": "interaction_policy_affinity",
-          "semantic_relationship_score": null,
-          "dominant_relation": "unclassified",
-          "relationship_label": "unclassified",
-          "assessed_relationship": "unclassified",
-          "observed_relationship_label": "unclassified",
-          "evidence_status": "no_classified_evidence",
-          "evidence_level": "none",
-          "evidence_sufficient": false,
-          "directional_consistency": 0.0,
-          "relationship_confidence": null,
-          "classification_coverage": 0.0,
-          "interaction_count": 1,
-          "relationship_counts": {
-            "cooperative": 0,
-            "conflictual": 0,
-            "neutral": 0,
-            "mixed": 0,
-            "unclassified": 1
-          },
-          "topics": {
-            "rule_of_law": 2.65
+            "defence": 2.3
           }
         },
         {
           "source": "DE",
-          "target": "TR",
-          "score": 50.0,
-          "band": "medium",
-          "direct_score": 0.0,
-          "similarity_score": 100.0,
-          "topic_score": 100.0,
-          "direct_weight": 0.0,
-          "similarity_weight": 1.0,
-          "score_meaning": "interaction_policy_affinity"
-        },
-        {
-          "source": "DE",
           "target": "US",
-          "score": 39.41,
-          "band": "low",
+          "score": 54.73,
+          "band": "medium",
           "direct_score": 27.14,
-          "similarity_score": 58.3,
-          "topic_score": 41.76,
+          "similarity_score": 91.2,
+          "topic_score": 69.01,
           "direct_weight": 1.9,
-          "similarity_weight": 0.583,
+          "similarity_weight": 0.912,
           "score_meaning": "interaction_policy_affinity",
           "semantic_relationship_score": null,
           "dominant_relation": "unclassified",
@@ -187,23 +141,204 @@
           }
         },
         {
+          "source": "DE",
+          "target": "TR",
+          "score": 50.0,
+          "band": "medium",
+          "direct_score": 0.0,
+          "similarity_score": 100.0,
+          "topic_score": 100.0,
+          "direct_weight": 0.0,
+          "similarity_weight": 1.0,
+          "score_meaning": "interaction_policy_affinity"
+        },
+        {
+          "source": "NL",
+          "target": "TR",
+          "score": 50.0,
+          "band": "medium",
+          "direct_score": 0.0,
+          "similarity_score": 100.0,
+          "topic_score": 100.0,
+          "direct_weight": 0.0,
+          "similarity_weight": 1.0,
+          "score_meaning": "interaction_policy_affinity"
+        },
+        {
+          "source": "CN",
+          "target": "FR",
+          "score": 44.15,
+          "band": "medium",
+          "direct_score": 25.0,
+          "similarity_score": 71.7,
+          "topic_score": 50.72,
+          "direct_weight": 1.75,
+          "similarity_weight": 0.717,
+          "score_meaning": "interaction_policy_affinity",
+          "semantic_relationship_score": null,
+          "dominant_relation": "unclassified",
+          "relationship_label": "unclassified",
+          "assessed_relationship": "unclassified",
+          "observed_relationship_label": "unclassified",
+          "evidence_status": "no_classified_evidence",
+          "evidence_level": "none",
+          "evidence_sufficient": false,
+          "directional_consistency": 0.0,
+          "relationship_confidence": null,
+          "classification_coverage": 0.0,
+          "interaction_count": 1,
+          "relationship_counts": {
+            "cooperative": 0,
+            "conflictual": 0,
+            "neutral": 0,
+            "mixed": 0,
+            "unclassified": 1
+          },
+          "topics": {
+            "trade": 1.75
+          }
+        },
+        {
           "source": "CY",
           "target": "US",
-          "score": 25.84,
+          "score": 41.16,
+          "band": "medium",
+          "direct_score": 0.0,
+          "similarity_score": 91.2,
+          "topic_score": 69.01,
+          "direct_weight": 0.0,
+          "similarity_weight": 0.912,
+          "score_meaning": "interaction_policy_affinity"
+        },
+        {
+          "source": "FR",
+          "target": "US",
+          "score": 41.08,
+          "band": "medium",
+          "direct_score": 24.29,
+          "similarity_score": 63.6,
+          "topic_score": 49.28,
+          "direct_weight": 1.7,
+          "similarity_weight": 0.636,
+          "score_meaning": "interaction_policy_affinity",
+          "semantic_relationship_score": null,
+          "dominant_relation": "unclassified",
+          "relationship_label": "unclassified",
+          "assessed_relationship": "unclassified",
+          "observed_relationship_label": "unclassified",
+          "evidence_status": "no_classified_evidence",
+          "evidence_level": "none",
+          "evidence_sufficient": false,
+          "directional_consistency": 0.0,
+          "relationship_confidence": null,
+          "classification_coverage": 0.0,
+          "interaction_count": 1,
+          "relationship_counts": {
+            "cooperative": 0,
+            "conflictual": 0,
+            "neutral": 0,
+            "mixed": 0,
+            "unclassified": 1
+          },
+          "topics": {
+            "defence": 1.7
+          }
+        },
+        {
+          "source": "CZ",
+          "target": "US",
+          "score": 37.43,
+          "band": "low",
+          "direct_score": 37.86,
+          "similarity_score": 41.0,
+          "topic_score": 30.99,
+          "direct_weight": 2.65,
+          "similarity_weight": 0.41,
+          "score_meaning": "interaction_policy_affinity",
+          "semantic_relationship_score": null,
+          "dominant_relation": "unclassified",
+          "relationship_label": "unclassified",
+          "assessed_relationship": "unclassified",
+          "observed_relationship_label": "unclassified",
+          "evidence_status": "no_classified_evidence",
+          "evidence_level": "none",
+          "evidence_sufficient": false,
+          "directional_consistency": 0.0,
+          "relationship_confidence": null,
+          "classification_coverage": 0.0,
+          "interaction_count": 1,
+          "relationship_counts": {
+            "cooperative": 0,
+            "conflictual": 0,
+            "neutral": 0,
+            "mixed": 0,
+            "unclassified": 1
+          },
+          "topics": {
+            "rule_of_law": 2.65
+          }
+        },
+        {
+          "source": "FR",
+          "target": "TR",
+          "score": 30.77,
           "band": "low",
           "direct_score": 0.0,
-          "similarity_score": 58.3,
-          "topic_score": 41.76,
+          "similarity_score": 69.7,
+          "topic_score": 49.28,
           "direct_weight": 0.0,
-          "similarity_weight": 0.583,
+          "similarity_weight": 0.697,
           "score_meaning": "interaction_policy_affinity"
         }
       ],
       "by_country": [
         {
-          "country": "TR",
+          "country": "CY",
           "relationship_count": 2,
-          "average_score": 75.0,
+          "average_score": 70.58,
+          "strongest_partner": "TR",
+          "strongest_score": 100.0,
+          "top_partners": [
+            {
+              "partner": "TR",
+              "score": 100.0,
+              "band": "very_high",
+              "direct_score": 100.0,
+              "similarity_score": 100.0,
+              "topic_score": 100.0,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            },
+            {
+              "partner": "US",
+              "score": 41.16,
+              "band": "medium",
+              "direct_score": 0.0,
+              "similarity_score": 91.2,
+              "topic_score": 69.01,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            }
+          ]
+        },
+        {
+          "country": "TR",
+          "relationship_count": 4,
+          "average_score": 57.69,
           "strongest_partner": "CY",
           "strongest_score": 100.0,
           "top_partners": [
@@ -240,139 +375,9 @@
               "evidence_sufficient": false,
               "relationship_confidence": null,
               "classification_coverage": 0.0
-            }
-          ]
-        },
-        {
-          "country": "CY",
-          "relationship_count": 2,
-          "average_score": 62.92,
-          "strongest_partner": "TR",
-          "strongest_score": 100.0,
-          "top_partners": [
-            {
-              "partner": "TR",
-              "score": 100.0,
-              "band": "very_high",
-              "direct_score": 100.0,
-              "similarity_score": 100.0,
-              "topic_score": 100.0,
-              "semantic_relationship_score": null,
-              "dominant_relation": "unclassified",
-              "relationship_label": "unclassified",
-              "assessed_relationship": "unclassified",
-              "observed_relationship_label": "unclassified",
-              "evidence_level": "none",
-              "evidence_sufficient": false,
-              "relationship_confidence": null,
-              "classification_coverage": 0.0
             },
             {
-              "partner": "US",
-              "score": 25.84,
-              "band": "low",
-              "direct_score": 0.0,
-              "similarity_score": 58.3,
-              "topic_score": 41.76,
-              "semantic_relationship_score": null,
-              "dominant_relation": "unclassified",
-              "relationship_label": "unclassified",
-              "assessed_relationship": "unclassified",
-              "observed_relationship_label": "unclassified",
-              "evidence_level": "none",
-              "evidence_sufficient": false,
-              "relationship_confidence": null,
-              "classification_coverage": 0.0
-            }
-          ]
-        },
-        {
-          "country": "CN",
-          "relationship_count": 1,
-          "average_score": 62.5,
-          "strongest_partner": "FR",
-          "strongest_score": 62.5,
-          "top_partners": [
-            {
-              "partner": "FR",
-              "score": 62.5,
-              "band": "high",
-              "direct_score": 25.0,
-              "similarity_score": 100.0,
-              "topic_score": 100.0,
-              "semantic_relationship_score": null,
-              "dominant_relation": "unclassified",
-              "relationship_label": "unclassified",
-              "assessed_relationship": "unclassified",
-              "observed_relationship_label": "unclassified",
-              "evidence_level": "none",
-              "evidence_sufficient": false,
-              "relationship_confidence": null,
-              "classification_coverage": 0.0
-            }
-          ]
-        },
-        {
-          "country": "FR",
-          "relationship_count": 1,
-          "average_score": 62.5,
-          "strongest_partner": "CN",
-          "strongest_score": 62.5,
-          "top_partners": [
-            {
-              "partner": "CN",
-              "score": 62.5,
-              "band": "high",
-              "direct_score": 25.0,
-              "similarity_score": 100.0,
-              "topic_score": 100.0,
-              "semantic_relationship_score": null,
-              "dominant_relation": "unclassified",
-              "relationship_label": "unclassified",
-              "assessed_relationship": "unclassified",
-              "observed_relationship_label": "unclassified",
-              "evidence_level": "none",
-              "evidence_sufficient": false,
-              "relationship_confidence": null,
-              "classification_coverage": 0.0
-            }
-          ]
-        },
-        {
-          "country": "CZ",
-          "relationship_count": 1,
-          "average_score": 54.97,
-          "strongest_partner": "US",
-          "strongest_score": 54.97,
-          "top_partners": [
-            {
-              "partner": "US",
-              "score": 54.97,
-              "band": "medium",
-              "direct_score": 37.86,
-              "similarity_score": 81.3,
-              "topic_score": 58.24,
-              "semantic_relationship_score": null,
-              "dominant_relation": "unclassified",
-              "relationship_label": "unclassified",
-              "assessed_relationship": "unclassified",
-              "observed_relationship_label": "unclassified",
-              "evidence_level": "none",
-              "evidence_sufficient": false,
-              "relationship_confidence": null,
-              "classification_coverage": 0.0
-            }
-          ]
-        },
-        {
-          "country": "DE",
-          "relationship_count": 2,
-          "average_score": 44.7,
-          "strongest_partner": "TR",
-          "strongest_score": 50.0,
-          "top_partners": [
-            {
-              "partner": "TR",
+              "partner": "NL",
               "score": 50.0,
               "band": "medium",
               "direct_score": 0.0,
@@ -389,12 +394,98 @@
               "classification_coverage": 0.0
             },
             {
-              "partner": "US",
-              "score": 39.41,
+              "partner": "FR",
+              "score": 30.77,
               "band": "low",
+              "direct_score": 0.0,
+              "similarity_score": 69.7,
+              "topic_score": 49.28,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            }
+          ]
+        },
+        {
+          "country": "NL",
+          "relationship_count": 2,
+          "average_score": 53.8,
+          "strongest_partner": "US",
+          "strongest_score": 57.59,
+          "top_partners": [
+            {
+              "partner": "US",
+              "score": 57.59,
+              "band": "medium",
+              "direct_score": 32.86,
+              "similarity_score": 91.2,
+              "topic_score": 69.01,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            },
+            {
+              "partner": "TR",
+              "score": 50.0,
+              "band": "medium",
+              "direct_score": 0.0,
+              "similarity_score": 100.0,
+              "topic_score": 100.0,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            }
+          ]
+        },
+        {
+          "country": "DE",
+          "relationship_count": 2,
+          "average_score": 52.36,
+          "strongest_partner": "US",
+          "strongest_score": 54.73,
+          "top_partners": [
+            {
+              "partner": "US",
+              "score": 54.73,
+              "band": "medium",
               "direct_score": 27.14,
-              "similarity_score": 58.3,
-              "topic_score": 41.76,
+              "similarity_score": 91.2,
+              "topic_score": 69.01,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            },
+            {
+              "partner": "TR",
+              "score": 50.0,
+              "band": "medium",
+              "direct_score": 0.0,
+              "similarity_score": 100.0,
+              "topic_score": 100.0,
               "semantic_relationship_score": null,
               "dominant_relation": "unclassified",
               "relationship_label": "unclassified",
@@ -409,18 +500,18 @@
         },
         {
           "country": "US",
-          "relationship_count": 3,
-          "average_score": 40.07,
-          "strongest_partner": "CZ",
-          "strongest_score": 54.97,
+          "relationship_count": 5,
+          "average_score": 46.4,
+          "strongest_partner": "NL",
+          "strongest_score": 57.59,
           "top_partners": [
             {
-              "partner": "CZ",
-              "score": 54.97,
+              "partner": "NL",
+              "score": 57.59,
               "band": "medium",
-              "direct_score": 37.86,
-              "similarity_score": 81.3,
-              "topic_score": 58.24,
+              "direct_score": 32.86,
+              "similarity_score": 91.2,
+              "topic_score": 69.01,
               "semantic_relationship_score": null,
               "dominant_relation": "unclassified",
               "relationship_label": "unclassified",
@@ -433,11 +524,11 @@
             },
             {
               "partner": "DE",
-              "score": 39.41,
-              "band": "low",
+              "score": 54.73,
+              "band": "medium",
               "direct_score": 27.14,
-              "similarity_score": 58.3,
-              "topic_score": 41.76,
+              "similarity_score": 91.2,
+              "topic_score": 69.01,
               "semantic_relationship_score": null,
               "dominant_relation": "unclassified",
               "relationship_label": "unclassified",
@@ -450,11 +541,157 @@
             },
             {
               "partner": "CY",
-              "score": 25.84,
+              "score": 41.16,
+              "band": "medium",
+              "direct_score": 0.0,
+              "similarity_score": 91.2,
+              "topic_score": 69.01,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            },
+            {
+              "partner": "FR",
+              "score": 41.08,
+              "band": "medium",
+              "direct_score": 24.29,
+              "similarity_score": 63.6,
+              "topic_score": 49.28,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            },
+            {
+              "partner": "CZ",
+              "score": 37.43,
+              "band": "low",
+              "direct_score": 37.86,
+              "similarity_score": 41.0,
+              "topic_score": 30.99,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            }
+          ]
+        },
+        {
+          "country": "CN",
+          "relationship_count": 1,
+          "average_score": 44.15,
+          "strongest_partner": "FR",
+          "strongest_score": 44.15,
+          "top_partners": [
+            {
+              "partner": "FR",
+              "score": 44.15,
+              "band": "medium",
+              "direct_score": 25.0,
+              "similarity_score": 71.7,
+              "topic_score": 50.72,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            }
+          ]
+        },
+        {
+          "country": "FR",
+          "relationship_count": 3,
+          "average_score": 38.67,
+          "strongest_partner": "CN",
+          "strongest_score": 44.15,
+          "top_partners": [
+            {
+              "partner": "CN",
+              "score": 44.15,
+              "band": "medium",
+              "direct_score": 25.0,
+              "similarity_score": 71.7,
+              "topic_score": 50.72,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            },
+            {
+              "partner": "US",
+              "score": 41.08,
+              "band": "medium",
+              "direct_score": 24.29,
+              "similarity_score": 63.6,
+              "topic_score": 49.28,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            },
+            {
+              "partner": "TR",
+              "score": 30.77,
               "band": "low",
               "direct_score": 0.0,
-              "similarity_score": 58.3,
-              "topic_score": 41.76,
+              "similarity_score": 69.7,
+              "topic_score": 49.28,
+              "semantic_relationship_score": null,
+              "dominant_relation": "unclassified",
+              "relationship_label": "unclassified",
+              "assessed_relationship": "unclassified",
+              "observed_relationship_label": "unclassified",
+              "evidence_level": "none",
+              "evidence_sufficient": false,
+              "relationship_confidence": null,
+              "classification_coverage": 0.0
+            }
+          ]
+        },
+        {
+          "country": "CZ",
+          "relationship_count": 1,
+          "average_score": 37.43,
+          "strongest_partner": "US",
+          "strongest_score": 37.43,
+          "top_partners": [
+            {
+              "partner": "US",
+              "score": 37.43,
+              "band": "low",
+              "direct_score": 37.86,
+              "similarity_score": 41.0,
+              "topic_score": 30.99,
               "semantic_relationship_score": null,
               "dominant_relation": "unclassified",
               "relationship_label": "unclassified",
@@ -471,13 +708,13 @@
     }
   },
   "previous": {
-    "event_count": 3,
+    "event_count": 1,
     "relationship_index": {
       "layer": "combined",
       "mode": "external",
       "window_days": 7,
-      "pair_count": 4,
-      "country_count": 4,
+      "pair_count": 1,
+      "country_count": 2,
       "weights": {
         "direct": 0.5,
         "similarity": 0.3,
@@ -507,45 +744,11 @@
       },
       "pairs": [
         {
-          "source": "CN",
-          "target": "ES",
+          "source": "SE",
+          "target": "US",
           "score": 100.0,
           "band": "very_high",
           "direct_score": 100.0,
-          "similarity_score": 100.0,
-          "topic_score": 100.0,
-          "direct_weight": 5.2,
-          "similarity_weight": 1.0,
-          "score_meaning": "interaction_policy_affinity",
-          "semantic_relationship_score": null,
-          "dominant_relation": "unclassified",
-          "relationship_label": "unclassified",
-          "assessed_relationship": "unclassified",
-          "observed_relationship_label": "unclassified",
-          "evidence_status": "no_classified_evidence",
-          "evidence_level": "none",
-          "evidence_sufficient": false,
-          "directional_consistency": 0.0,
-          "relationship_confidence": null,
-          "classification_coverage": 0.0,
-          "interaction_count": 1,
-          "relationship_counts": {
-            "cooperative": 0,
-            "conflictual": 0,
-            "neutral": 0,
-            "mixed": 0,
-            "unclassified": 1
-          },
-          "topics": {
-            "trade": 5.2
-          }
-        },
-        {
-          "source": "SE",
-          "target": "US",
-          "score": 73.27,
-          "band": "high",
-          "direct_score": 46.54,
           "similarity_score": 100.0,
           "topic_score": 100.0,
           "direct_weight": 2.42,
@@ -573,148 +776,21 @@
           "topics": {
             "trade": 2.42
           }
-        },
-        {
-          "source": "CN",
-          "target": "SE",
-          "score": 50.0,
-          "band": "medium",
-          "direct_score": 0.0,
-          "similarity_score": 100.0,
-          "topic_score": 100.0,
-          "direct_weight": 0.0,
-          "similarity_weight": 1.0,
-          "score_meaning": "interaction_policy_affinity"
-        },
-        {
-          "source": "ES",
-          "target": "US",
-          "score": 50.0,
-          "band": "medium",
-          "direct_score": 0.0,
-          "similarity_score": 100.0,
-          "topic_score": 100.0,
-          "direct_weight": 0.0,
-          "similarity_weight": 1.0,
-          "score_meaning": "interaction_policy_affinity"
         }
       ],
       "by_country": [
         {
-          "country": "CN",
-          "relationship_count": 2,
-          "average_score": 75.0,
-          "strongest_partner": "ES",
-          "strongest_score": 100.0,
-          "top_partners": [
-            {
-              "partner": "ES",
-              "score": 100.0,
-              "band": "very_high",
-              "direct_score": 100.0,
-              "similarity_score": 100.0,
-              "topic_score": 100.0,
-              "semantic_relationship_score": null,
-              "dominant_relation": "unclassified",
-              "relationship_label": "unclassified",
-              "assessed_relationship": "unclassified",
-              "observed_relationship_label": "unclassified",
-              "evidence_level": "none",
-              "evidence_sufficient": false,
-              "relationship_confidence": null,
-              "classification_coverage": 0.0
-            },
-            {
-              "partner": "SE",
-              "score": 50.0,
-              "band": "medium",
-              "direct_score": 0.0,
-              "similarity_score": 100.0,
-              "topic_score": 100.0,
-              "semantic_relationship_score": null,
-              "dominant_relation": "unclassified",
-              "relationship_label": "unclassified",
-              "assessed_relationship": "unclassified",
-              "observed_relationship_label": "unclassified",
-              "evidence_level": "none",
-              "evidence_sufficient": false,
-              "relationship_confidence": null,
-              "classification_coverage": 0.0
-            }
-          ]
-        },
-        {
-          "country": "ES",
-          "relationship_count": 2,
-          "average_score": 75.0,
-          "strongest_partner": "CN",
-          "strongest_score": 100.0,
-          "top_partners": [
-            {
-              "partner": "CN",
-              "score": 100.0,
-              "band": "very_high",
-              "direct_score": 100.0,
-              "similarity_score": 100.0,
-              "topic_score": 100.0,
-              "semantic_relationship_score": null,
-              "dominant_relation": "unclassified",
-              "relationship_label": "unclassified",
-              "assessed_relationship": "unclassified",
-              "observed_relationship_label": "unclassified",
-              "evidence_level": "none",
-              "evidence_sufficient": false,
-              "relationship_confidence": null,
-              "classification_coverage": 0.0
-            },
-            {
-              "partner": "US",
-              "score": 50.0,
-              "band": "medium",
-              "direct_score": 0.0,
-              "similarity_score": 100.0,
-              "topic_score": 100.0,
-              "semantic_relationship_score": null,
-              "dominant_relation": "unclassified",
-              "relationship_label": "unclassified",
-              "assessed_relationship": "unclassified",
-              "observed_relationship_label": "unclassified",
-              "evidence_level": "none",
-              "evidence_sufficient": false,
-              "relationship_confidence": null,
-              "classification_coverage": 0.0
-            }
-          ]
-        },
-        {
           "country": "SE",
-          "relationship_count": 2,
-          "average_score": 61.63,
+          "relationship_count": 1,
+          "average_score": 100.0,
           "strongest_partner": "US",
-          "strongest_score": 73.27,
+          "strongest_score": 100.0,
           "top_partners": [
             {
               "partner": "US",
-              "score": 73.27,
-              "band": "high",
-              "direct_score": 46.54,
-              "similarity_score": 100.0,
-              "topic_score": 100.0,
-              "semantic_relationship_score": null,
-              "dominant_relation": "unclassified",
-              "relationship_label": "unclassified",
-              "assessed_relationship": "unclassified",
-              "observed_relationship_label": "unclassified",
-              "evidence_level": "none",
-              "evidence_sufficient": false,
-              "relationship_confidence": null,
-              "classification_coverage": 0.0
-            },
-            {
-              "partner": "CN",
-              "score": 50.0,
-              "band": "medium",
-              "direct_score": 0.0,
+              "score": 100.0,
+              "band": "very_high",
+              "direct_score": 100.0,
               "similarity_score": 100.0,
               "topic_score": 100.0,
               "semantic_relationship_score": null,
@@ -731,33 +807,16 @@
         },
         {
           "country": "US",
-          "relationship_count": 2,
-          "average_score": 61.63,
+          "relationship_count": 1,
+          "average_score": 100.0,
           "strongest_partner": "SE",
-          "strongest_score": 73.27,
+          "strongest_score": 100.0,
           "top_partners": [
             {
               "partner": "SE",
-              "score": 73.27,
-              "band": "high",
-              "direct_score": 46.54,
-              "similarity_score": 100.0,
-              "topic_score": 100.0,
-              "semantic_relationship_score": null,
-              "dominant_relation": "unclassified",
-              "relationship_label": "unclassified",
-              "assessed_relationship": "unclassified",
-              "observed_relationship_label": "unclassified",
-              "evidence_level": "none",
-              "evidence_sufficient": false,
-              "relationship_confidence": null,
-              "classification_coverage": 0.0
-            },
-            {
-              "partner": "ES",
-              "score": 50.0,
-              "band": "medium",
-              "direct_score": 0.0,
+              "score": 100.0,
+              "band": "very_high",
+              "direct_score": 100.0,
               "similarity_score": 100.0,
               "topic_score": 100.0,
               "semantic_relationship_score": null,
@@ -777,20 +836,6 @@
   },
   "pair_changes": [
     {
-      "source": "CN",
-      "target": "ES",
-      "current_score": 0.0,
-      "previous_score": 100.0,
-      "delta": -100.0,
-      "status": "lost",
-      "current_band": null,
-      "previous_band": "very_high",
-      "current_semantic_relationship_score": null,
-      "previous_semantic_relationship_score": null,
-      "current_relation": null,
-      "previous_relation": "unclassified"
-    },
-    {
       "source": "CY",
       "target": "TR",
       "current_score": 100.0,
@@ -808,36 +853,22 @@
       "source": "SE",
       "target": "US",
       "current_score": 0.0,
-      "previous_score": 73.27,
-      "delta": -73.27,
+      "previous_score": 100.0,
+      "delta": -100.0,
       "status": "lost",
       "current_band": null,
-      "previous_band": "high",
+      "previous_band": "very_high",
       "current_semantic_relationship_score": null,
       "previous_semantic_relationship_score": null,
       "current_relation": null,
       "previous_relation": "unclassified"
     },
     {
-      "source": "CN",
-      "target": "FR",
-      "current_score": 62.5,
-      "previous_score": 0.0,
-      "delta": 62.5,
-      "status": "gained",
-      "current_band": "high",
-      "previous_band": null,
-      "current_semantic_relationship_score": null,
-      "previous_semantic_relationship_score": null,
-      "current_relation": "unclassified",
-      "previous_relation": null
-    },
-    {
-      "source": "CZ",
+      "source": "NL",
       "target": "US",
-      "current_score": 54.97,
+      "current_score": 57.59,
       "previous_score": 0.0,
-      "delta": 54.97,
+      "delta": 57.59,
       "status": "gained",
       "current_band": "medium",
       "previous_band": null,
@@ -847,17 +878,17 @@
       "previous_relation": null
     },
     {
-      "source": "CN",
-      "target": "SE",
-      "current_score": 0.0,
-      "previous_score": 50.0,
-      "delta": -50.0,
-      "status": "lost",
-      "current_band": null,
-      "previous_band": "medium",
+      "source": "DE",
+      "target": "US",
+      "current_score": 54.73,
+      "previous_score": 0.0,
+      "delta": 54.73,
+      "status": "gained",
+      "current_band": "medium",
+      "previous_band": null,
       "current_semantic_relationship_score": null,
       "previous_semantic_relationship_score": null,
-      "current_relation": null,
+      "current_relation": "unclassified",
       "previous_relation": null
     },
     {
@@ -875,27 +906,27 @@
       "previous_relation": null
     },
     {
-      "source": "ES",
-      "target": "US",
-      "current_score": 0.0,
-      "previous_score": 50.0,
-      "delta": -50.0,
-      "status": "lost",
-      "current_band": null,
-      "previous_band": "medium",
+      "source": "NL",
+      "target": "TR",
+      "current_score": 50.0,
+      "previous_score": 0.0,
+      "delta": 50.0,
+      "status": "gained",
+      "current_band": "medium",
+      "previous_band": null,
       "current_semantic_relationship_score": null,
       "previous_semantic_relationship_score": null,
       "current_relation": null,
       "previous_relation": null
     },
     {
-      "source": "DE",
-      "target": "US",
-      "current_score": 39.41,
+      "source": "CN",
+      "target": "FR",
+      "current_score": 44.15,
       "previous_score": 0.0,
-      "delta": 39.41,
+      "delta": 44.15,
       "status": "gained",
-      "current_band": "low",
+      "current_band": "medium",
       "previous_band": null,
       "current_semantic_relationship_score": null,
       "previous_semantic_relationship_score": null,
@@ -905,9 +936,51 @@
     {
       "source": "CY",
       "target": "US",
-      "current_score": 25.84,
+      "current_score": 41.16,
       "previous_score": 0.0,
-      "delta": 25.84,
+      "delta": 41.16,
+      "status": "gained",
+      "current_band": "medium",
+      "previous_band": null,
+      "current_semantic_relationship_score": null,
+      "previous_semantic_relationship_score": null,
+      "current_relation": null,
+      "previous_relation": null
+    },
+    {
+      "source": "FR",
+      "target": "US",
+      "current_score": 41.08,
+      "previous_score": 0.0,
+      "delta": 41.08,
+      "status": "gained",
+      "current_band": "medium",
+      "previous_band": null,
+      "current_semantic_relationship_score": null,
+      "previous_semantic_relationship_score": null,
+      "current_relation": "unclassified",
+      "previous_relation": null
+    },
+    {
+      "source": "CZ",
+      "target": "US",
+      "current_score": 37.43,
+      "previous_score": 0.0,
+      "delta": 37.43,
+      "status": "gained",
+      "current_band": "low",
+      "previous_band": null,
+      "current_semantic_relationship_score": null,
+      "previous_semantic_relationship_score": null,
+      "current_relation": "unclassified",
+      "previous_relation": null
+    },
+    {
+      "source": "FR",
+      "target": "TR",
+      "current_score": 30.77,
+      "previous_score": 0.0,
+      "delta": 30.77,
       "status": "gained",
       "current_band": "low",
       "previous_band": null,
@@ -919,17 +992,17 @@
   ],
   "by_country": [
     {
-      "country": "ES",
+      "country": "SE",
       "relationship_count_current": 0,
-      "relationship_count_previous": 2,
-      "relationship_count_delta": -2,
+      "relationship_count_previous": 1,
+      "relationship_count_delta": -1,
       "average_score_current": 0.0,
-      "average_score_previous": 75.0,
-      "average_score_delta": -75.0,
+      "average_score_previous": 100.0,
+      "average_score_delta": -100.0,
       "gained_relationships": [],
       "lost_relationships": [
         {
-          "partner": "CN",
+          "partner": "US",
           "current_score": 0.0,
           "previous_score": 100.0,
           "delta": -100.0,
@@ -938,24 +1011,13 @@
           "previous_semantic_relationship_score": null,
           "current_relation": null,
           "previous_relation": "unclassified"
-        },
-        {
-          "partner": "US",
-          "current_score": 0.0,
-          "previous_score": 50.0,
-          "delta": -50.0,
-          "status": "lost",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": null,
-          "previous_relation": null
         }
       ],
       "improved_relationships": [],
       "declined_relationships": [],
       "top_changes": [
         {
-          "partner": "CN",
+          "partner": "US",
           "current_score": 0.0,
           "previous_score": 100.0,
           "delta": -100.0,
@@ -964,13 +1026,62 @@
           "previous_semantic_relationship_score": null,
           "current_relation": null,
           "previous_relation": "unclassified"
+        }
+      ]
+    },
+    {
+      "country": "CY",
+      "relationship_count_current": 2,
+      "relationship_count_previous": 0,
+      "relationship_count_delta": 2,
+      "average_score_current": 70.58,
+      "average_score_previous": 0.0,
+      "average_score_delta": 70.58,
+      "gained_relationships": [
+        {
+          "partner": "TR",
+          "current_score": 100.0,
+          "previous_score": 0.0,
+          "delta": 100.0,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": "unclassified",
+          "previous_relation": null
         },
         {
           "partner": "US",
-          "current_score": 0.0,
-          "previous_score": 50.0,
-          "delta": -50.0,
-          "status": "lost",
+          "current_score": 41.16,
+          "previous_score": 0.0,
+          "delta": 41.16,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": null,
+          "previous_relation": null
+        }
+      ],
+      "lost_relationships": [],
+      "improved_relationships": [],
+      "declined_relationships": [],
+      "top_changes": [
+        {
+          "partner": "TR",
+          "current_score": 100.0,
+          "previous_score": 0.0,
+          "delta": 100.0,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": "unclassified",
+          "previous_relation": null
+        },
+        {
+          "partner": "US",
+          "current_score": 41.16,
+          "previous_score": 0.0,
+          "delta": 41.16,
+          "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
           "current_relation": null,
@@ -980,12 +1091,12 @@
     },
     {
       "country": "TR",
-      "relationship_count_current": 2,
+      "relationship_count_current": 4,
       "relationship_count_previous": 0,
-      "relationship_count_delta": 2,
-      "average_score_current": 75.0,
+      "relationship_count_delta": 4,
+      "average_score_current": 57.69,
       "average_score_previous": 0.0,
-      "average_score_delta": 75.0,
+      "average_score_delta": 57.69,
       "gained_relationships": [
         {
           "partner": "CY",
@@ -1008,6 +1119,28 @@
           "previous_semantic_relationship_score": null,
           "current_relation": null,
           "previous_relation": null
+        },
+        {
+          "partner": "NL",
+          "current_score": 50.0,
+          "previous_score": 0.0,
+          "delta": 50.0,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": null,
+          "previous_relation": null
+        },
+        {
+          "partner": "FR",
+          "current_score": 30.77,
+          "previous_score": 0.0,
+          "delta": 30.77,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": null,
+          "previous_relation": null
         }
       ],
       "lost_relationships": [],
@@ -1035,23 +1168,45 @@
           "previous_semantic_relationship_score": null,
           "current_relation": null,
           "previous_relation": null
+        },
+        {
+          "partner": "NL",
+          "current_score": 50.0,
+          "previous_score": 0.0,
+          "delta": 50.0,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": null,
+          "previous_relation": null
+        },
+        {
+          "partner": "FR",
+          "current_score": 30.77,
+          "previous_score": 0.0,
+          "delta": 30.77,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": null,
+          "previous_relation": null
         }
       ]
     },
     {
-      "country": "CY",
+      "country": "NL",
       "relationship_count_current": 2,
       "relationship_count_previous": 0,
       "relationship_count_delta": 2,
-      "average_score_current": 62.92,
+      "average_score_current": 53.8,
       "average_score_previous": 0.0,
-      "average_score_delta": 62.92,
+      "average_score_delta": 53.8,
       "gained_relationships": [
         {
-          "partner": "TR",
-          "current_score": 100.0,
+          "partner": "US",
+          "current_score": 57.59,
           "previous_score": 0.0,
-          "delta": 100.0,
+          "delta": 57.59,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1059,10 +1214,10 @@
           "previous_relation": null
         },
         {
-          "partner": "US",
-          "current_score": 25.84,
+          "partner": "TR",
+          "current_score": 50.0,
           "previous_score": 0.0,
-          "delta": 25.84,
+          "delta": 50.0,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1075,10 +1230,10 @@
       "declined_relationships": [],
       "top_changes": [
         {
-          "partner": "TR",
-          "current_score": 100.0,
+          "partner": "US",
+          "current_score": 57.59,
           "previous_score": 0.0,
-          "delta": 100.0,
+          "delta": 57.59,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1086,10 +1241,10 @@
           "previous_relation": null
         },
         {
-          "partner": "US",
-          "current_score": 25.84,
+          "partner": "TR",
+          "current_score": 50.0,
           "previous_score": 0.0,
-          "delta": 25.84,
+          "delta": 50.0,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1099,19 +1254,63 @@
       ]
     },
     {
-      "country": "FR",
-      "relationship_count_current": 1,
-      "relationship_count_previous": 0,
-      "relationship_count_delta": 1,
-      "average_score_current": 62.5,
-      "average_score_previous": 0.0,
-      "average_score_delta": 62.5,
+      "country": "US",
+      "relationship_count_current": 5,
+      "relationship_count_previous": 1,
+      "relationship_count_delta": 4,
+      "average_score_current": 46.4,
+      "average_score_previous": 100.0,
+      "average_score_delta": -53.6,
       "gained_relationships": [
         {
-          "partner": "CN",
-          "current_score": 62.5,
+          "partner": "NL",
+          "current_score": 57.59,
           "previous_score": 0.0,
-          "delta": 62.5,
+          "delta": 57.59,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": "unclassified",
+          "previous_relation": null
+        },
+        {
+          "partner": "DE",
+          "current_score": 54.73,
+          "previous_score": 0.0,
+          "delta": 54.73,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": "unclassified",
+          "previous_relation": null
+        },
+        {
+          "partner": "CY",
+          "current_score": 41.16,
+          "previous_score": 0.0,
+          "delta": 41.16,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": null,
+          "previous_relation": null
+        },
+        {
+          "partner": "FR",
+          "current_score": 41.08,
+          "previous_score": 0.0,
+          "delta": 41.08,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": "unclassified",
+          "previous_relation": null
+        },
+        {
+          "partner": "CZ",
+          "current_score": 37.43,
+          "previous_score": 0.0,
+          "delta": 37.43,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1119,64 +1318,27 @@
           "previous_relation": null
         }
       ],
-      "lost_relationships": [],
-      "improved_relationships": [],
-      "declined_relationships": [],
-      "top_changes": [
-        {
-          "partner": "CN",
-          "current_score": 62.5,
-          "previous_score": 0.0,
-          "delta": 62.5,
-          "status": "gained",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": "unclassified",
-          "previous_relation": null
-        }
-      ]
-    },
-    {
-      "country": "SE",
-      "relationship_count_current": 0,
-      "relationship_count_previous": 2,
-      "relationship_count_delta": -2,
-      "average_score_current": 0.0,
-      "average_score_previous": 61.63,
-      "average_score_delta": -61.63,
-      "gained_relationships": [],
       "lost_relationships": [
         {
-          "partner": "US",
+          "partner": "SE",
           "current_score": 0.0,
-          "previous_score": 73.27,
-          "delta": -73.27,
+          "previous_score": 100.0,
+          "delta": -100.0,
           "status": "lost",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
           "current_relation": null,
           "previous_relation": "unclassified"
-        },
-        {
-          "partner": "CN",
-          "current_score": 0.0,
-          "previous_score": 50.0,
-          "delta": -50.0,
-          "status": "lost",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": null,
-          "previous_relation": null
         }
       ],
       "improved_relationships": [],
       "declined_relationships": [],
       "top_changes": [
         {
-          "partner": "US",
+          "partner": "SE",
           "current_score": 0.0,
-          "previous_score": 73.27,
-          "delta": -73.27,
+          "previous_score": 100.0,
+          "delta": -100.0,
           "status": "lost",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1184,48 +1346,54 @@
           "previous_relation": "unclassified"
         },
         {
-          "partner": "CN",
-          "current_score": 0.0,
-          "previous_score": 50.0,
-          "delta": -50.0,
-          "status": "lost",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": null,
-          "previous_relation": null
-        }
-      ]
-    },
-    {
-      "country": "CZ",
-      "relationship_count_current": 1,
-      "relationship_count_previous": 0,
-      "relationship_count_delta": 1,
-      "average_score_current": 54.97,
-      "average_score_previous": 0.0,
-      "average_score_delta": 54.97,
-      "gained_relationships": [
-        {
-          "partner": "US",
-          "current_score": 54.97,
+          "partner": "NL",
+          "current_score": 57.59,
           "previous_score": 0.0,
-          "delta": 54.97,
+          "delta": 57.59,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
           "current_relation": "unclassified",
           "previous_relation": null
-        }
-      ],
-      "lost_relationships": [],
-      "improved_relationships": [],
-      "declined_relationships": [],
-      "top_changes": [
+        },
         {
-          "partner": "US",
-          "current_score": 54.97,
+          "partner": "DE",
+          "current_score": 54.73,
           "previous_score": 0.0,
-          "delta": 54.97,
+          "delta": 54.73,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": "unclassified",
+          "previous_relation": null
+        },
+        {
+          "partner": "CY",
+          "current_score": 41.16,
+          "previous_score": 0.0,
+          "delta": 41.16,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": null,
+          "previous_relation": null
+        },
+        {
+          "partner": "FR",
+          "current_score": 41.08,
+          "previous_score": 0.0,
+          "delta": 41.08,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": "unclassified",
+          "previous_relation": null
+        },
+        {
+          "partner": "CZ",
+          "current_score": 37.43,
+          "previous_score": 0.0,
+          "delta": 37.43,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1239,10 +1407,21 @@
       "relationship_count_current": 2,
       "relationship_count_previous": 0,
       "relationship_count_delta": 2,
-      "average_score_current": 44.7,
+      "average_score_current": 52.36,
       "average_score_previous": 0.0,
-      "average_score_delta": 44.7,
+      "average_score_delta": 52.36,
       "gained_relationships": [
+        {
+          "partner": "US",
+          "current_score": 54.73,
+          "previous_score": 0.0,
+          "delta": 54.73,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": "unclassified",
+          "previous_relation": null
+        },
         {
           "partner": "TR",
           "current_score": 50.0,
@@ -1253,12 +1432,50 @@
           "previous_semantic_relationship_score": null,
           "current_relation": null,
           "previous_relation": null
-        },
+        }
+      ],
+      "lost_relationships": [],
+      "improved_relationships": [],
+      "declined_relationships": [],
+      "top_changes": [
         {
           "partner": "US",
-          "current_score": 39.41,
+          "current_score": 54.73,
           "previous_score": 0.0,
-          "delta": 39.41,
+          "delta": 54.73,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": "unclassified",
+          "previous_relation": null
+        },
+        {
+          "partner": "TR",
+          "current_score": 50.0,
+          "previous_score": 0.0,
+          "delta": 50.0,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": null,
+          "previous_relation": null
+        }
+      ]
+    },
+    {
+      "country": "CN",
+      "relationship_count_current": 1,
+      "relationship_count_previous": 0,
+      "relationship_count_delta": 1,
+      "average_score_current": 44.15,
+      "average_score_previous": 0.0,
+      "average_score_delta": 44.15,
+      "gained_relationships": [
+        {
+          "partner": "FR",
+          "current_score": 44.15,
+          "previous_score": 0.0,
+          "delta": 44.15,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1271,43 +1488,43 @@
       "declined_relationships": [],
       "top_changes": [
         {
-          "partner": "TR",
-          "current_score": 50.0,
+          "partner": "FR",
+          "current_score": 44.15,
           "previous_score": 0.0,
-          "delta": 50.0,
+          "delta": 44.15,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
-          "current_relation": null,
+          "current_relation": "unclassified",
+          "previous_relation": null
+        }
+      ]
+    },
+    {
+      "country": "FR",
+      "relationship_count_current": 3,
+      "relationship_count_previous": 0,
+      "relationship_count_delta": 3,
+      "average_score_current": 38.67,
+      "average_score_previous": 0.0,
+      "average_score_delta": 38.67,
+      "gained_relationships": [
+        {
+          "partner": "CN",
+          "current_score": 44.15,
+          "previous_score": 0.0,
+          "delta": 44.15,
+          "status": "gained",
+          "current_semantic_relationship_score": null,
+          "previous_semantic_relationship_score": null,
+          "current_relation": "unclassified",
           "previous_relation": null
         },
         {
           "partner": "US",
-          "current_score": 39.41,
+          "current_score": 41.08,
           "previous_score": 0.0,
-          "delta": 39.41,
-          "status": "gained",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": "unclassified",
-          "previous_relation": null
-        }
-      ]
-    },
-    {
-      "country": "US",
-      "relationship_count_current": 3,
-      "relationship_count_previous": 2,
-      "relationship_count_delta": 1,
-      "average_score_current": 40.07,
-      "average_score_previous": 61.63,
-      "average_score_delta": -21.56,
-      "gained_relationships": [
-        {
-          "partner": "CZ",
-          "current_score": 54.97,
-          "previous_score": 0.0,
-          "delta": 54.97,
+          "delta": 41.08,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1315,21 +1532,10 @@
           "previous_relation": null
         },
         {
-          "partner": "DE",
-          "current_score": 39.41,
+          "partner": "TR",
+          "current_score": 30.77,
           "previous_score": 0.0,
-          "delta": 39.41,
-          "status": "gained",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": "unclassified",
-          "previous_relation": null
-        },
-        {
-          "partner": "CY",
-          "current_score": 25.84,
-          "previous_score": 0.0,
-          "delta": 25.84,
+          "delta": 30.77,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1337,49 +1543,15 @@
           "previous_relation": null
         }
       ],
-      "lost_relationships": [
-        {
-          "partner": "SE",
-          "current_score": 0.0,
-          "previous_score": 73.27,
-          "delta": -73.27,
-          "status": "lost",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": null,
-          "previous_relation": "unclassified"
-        },
-        {
-          "partner": "ES",
-          "current_score": 0.0,
-          "previous_score": 50.0,
-          "delta": -50.0,
-          "status": "lost",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": null,
-          "previous_relation": null
-        }
-      ],
+      "lost_relationships": [],
       "improved_relationships": [],
       "declined_relationships": [],
       "top_changes": [
         {
-          "partner": "SE",
-          "current_score": 0.0,
-          "previous_score": 73.27,
-          "delta": -73.27,
-          "status": "lost",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": null,
-          "previous_relation": "unclassified"
-        },
-        {
-          "partner": "CZ",
-          "current_score": 54.97,
+          "partner": "CN",
+          "current_score": 44.15,
           "previous_score": 0.0,
-          "delta": 54.97,
+          "delta": 44.15,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1387,21 +1559,10 @@
           "previous_relation": null
         },
         {
-          "partner": "ES",
-          "current_score": 0.0,
-          "previous_score": 50.0,
-          "delta": -50.0,
-          "status": "lost",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": null,
-          "previous_relation": null
-        },
-        {
-          "partner": "DE",
-          "current_score": 39.41,
+          "partner": "US",
+          "current_score": 41.08,
           "previous_score": 0.0,
-          "delta": 39.41,
+          "delta": 41.08,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1409,10 +1570,10 @@
           "previous_relation": null
         },
         {
-          "partner": "CY",
-          "current_score": 25.84,
+          "partner": "TR",
+          "current_score": 30.77,
           "previous_score": 0.0,
-          "delta": 25.84,
+          "delta": 30.77,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1422,19 +1583,19 @@
       ]
     },
     {
-      "country": "CN",
+      "country": "CZ",
       "relationship_count_current": 1,
-      "relationship_count_previous": 2,
-      "relationship_count_delta": -1,
-      "average_score_current": 62.5,
-      "average_score_previous": 75.0,
-      "average_score_delta": -12.5,
+      "relationship_count_previous": 0,
+      "relationship_count_delta": 1,
+      "average_score_current": 37.43,
+      "average_score_previous": 0.0,
+      "average_score_delta": 37.43,
       "gained_relationships": [
         {
-          "partner": "FR",
-          "current_score": 62.5,
+          "partner": "US",
+          "current_score": 37.43,
           "previous_score": 0.0,
-          "delta": 62.5,
+          "delta": 37.43,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
@@ -1442,64 +1603,19 @@
           "previous_relation": null
         }
       ],
-      "lost_relationships": [
-        {
-          "partner": "ES",
-          "current_score": 0.0,
-          "previous_score": 100.0,
-          "delta": -100.0,
-          "status": "lost",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": null,
-          "previous_relation": "unclassified"
-        },
-        {
-          "partner": "SE",
-          "current_score": 0.0,
-          "previous_score": 50.0,
-          "delta": -50.0,
-          "status": "lost",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": null,
-          "previous_relation": null
-        }
-      ],
+      "lost_relationships": [],
       "improved_relationships": [],
       "declined_relationships": [],
       "top_changes": [
         {
-          "partner": "ES",
-          "current_score": 0.0,
-          "previous_score": 100.0,
-          "delta": -100.0,
-          "status": "lost",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": null,
-          "previous_relation": "unclassified"
-        },
-        {
-          "partner": "FR",
-          "current_score": 62.5,
+          "partner": "US",
+          "current_score": 37.43,
           "previous_score": 0.0,
-          "delta": 62.5,
+          "delta": 37.43,
           "status": "gained",
           "current_semantic_relationship_score": null,
           "previous_semantic_relationship_score": null,
           "current_relation": "unclassified",
-          "previous_relation": null
-        },
-        {
-          "partner": "SE",
-          "current_score": 0.0,
-          "previous_score": 50.0,
-          "delta": -50.0,
-          "status": "lost",
-          "current_semantic_relationship_score": null,
-          "previous_semantic_relationship_score": null,
-          "current_relation": null,
           "previous_relation": null
         }
       ]
