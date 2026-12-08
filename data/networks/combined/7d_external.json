@@ -6,7 +6,7 @@
     },
     {
       "id": "CY",
-      "weight": 7.0
+      "weight": 10.7
     },
     {
       "id": "CZ",
@@ -26,7 +26,7 @@
     },
     {
       "id": "TR",
-      "weight": 7.0
+      "weight": 10.7
     },
     {
       "id": "US",
@@ -67,11 +67,12 @@
     {
       "source": "CY",
       "target": "TR",
-      "weight": 7.0,
-      "interaction_weight": 7.0,
-      "interaction_count": 1,
+      "weight": 10.7,
+      "interaction_weight": 10.7,
+      "interaction_count": 2,
       "topics": {
-        "defence": 7.0
+        "defence": 8.85,
+        "ukraine_russia": 1.85
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -82,10 +83,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 1
+        "unclassified": 2
       },
       "classified_events": 0,
-      "unclassified_events": 1,
+      "unclassified_events": 2,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -215,7 +216,7 @@
       "directional_consistency": 0.0
     }
   ],
-  "event_count": 7,
+  "event_count": 8,
   "deduplication": {
     "enabled": true,
     "method": "gdelt_id_or_url_then_source_title_date_v1",
@@ -228,7 +229,7 @@
     "stance_inferred": false,
     "aggregation": "event interaction weight multiplied by normalized event-level topic salience",
     "event_topic_method_counts": {
-      "equal_legacy_topic_share_fallback": 7
+      "equal_legacy_topic_share_fallback": 8
     },
     "legacy_fallback": "events without topic_salience/topic_scores split one unit equally across their legacy topic list",
     "note": "Topic prominence does not imply support, opposition or shared policy position."
