@@ -6,7 +6,7 @@
     },
     {
       "id": "BE",
-      "weight": 5.34
+      "weight": 4.07
     },
     {
       "id": "BG",
@@ -30,7 +30,7 @@
     },
     {
       "id": "DK",
-      "weight": 15.22
+      "weight": 6.72
     },
     {
       "id": "EE",
@@ -46,7 +46,7 @@
     },
     {
       "id": "GB",
-      "weight": 44.03
+      "weight": 13.61
     },
     {
       "id": "GR",
@@ -58,7 +58,7 @@
     },
     {
       "id": "IE",
-      "weight": 35.26
+      "weight": 4.84
     },
     {
       "id": "IT",
@@ -82,7 +82,7 @@
     },
     {
       "id": "SE",
-      "weight": 10.92
+      "weight": 2.42
     },
     {
       "id": "TR",
@@ -94,7 +94,7 @@
     },
     {
       "id": "US",
-      "weight": 64.94
+      "weight": 63.67
     }
   ],
   "edges": [
@@ -166,36 +166,6 @@
       "interaction_count": 1,
       "topics": {
         "defence": 4.07
-      },
-      "relationship_score": null,
-      "dominant_relation": "unclassified",
-      "observed_relationship_label": "unclassified",
-      "relationship_confidence": null,
-      "relationship_counts": {
-        "cooperative": 0,
-        "conflictual": 0,
-        "neutral": 0,
-        "mixed": 0,
-        "unclassified": 1
-      },
-      "classified_events": 0,
-      "unclassified_events": 1,
-      "classification_coverage": 0.0,
-      "relationship_label": "unclassified",
-      "assessed_relationship": "unclassified",
-      "evidence_status": "no_classified_evidence",
-      "evidence_level": "none",
-      "evidence_sufficient": false,
-      "directional_consistency": 0.0
-    },
-    {
-      "source": "BE",
-      "target": "US",
-      "weight": 1.27,
-      "interaction_weight": 1.27,
-      "interaction_count": 1,
-      "topics": {
-        "defence": 1.27
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -431,36 +401,6 @@
     },
     {
       "source": "DK",
-      "target": "SE",
-      "weight": 8.5,
-      "interaction_weight": 8.5,
-      "interaction_count": 1,
-      "topics": {
-        "rule_of_law": 8.5
-      },
-      "relationship_score": null,
-      "dominant_relation": "unclassified",
-      "observed_relationship_label": "unclassified",
-      "relationship_confidence": null,
-      "relationship_counts": {
-        "cooperative": 0,
-        "conflictual": 0,
-        "neutral": 0,
-        "mixed": 0,
-        "unclassified": 1
-      },
-      "classified_events": 0,
-      "unclassified_events": 1,
-      "classification_coverage": 0.0,
-      "relationship_label": "unclassified",
-      "assessed_relationship": "unclassified",
-      "evidence_status": "no_classified_evidence",
-      "evidence_level": "none",
-      "evidence_sufficient": false,
-      "directional_consistency": 0.0
-    },
-    {
-      "source": "DK",
       "target": "US",
       "weight": 2.72,
       "interaction_weight": 2.72,
@@ -643,11 +583,11 @@
     {
       "source": "GB",
       "target": "IE",
-      "weight": 32.66,
-      "interaction_weight": 32.66,
-      "interaction_count": 4,
+      "weight": 2.24,
+      "interaction_weight": 2.24,
+      "interaction_count": 1,
       "topics": {
-        "defence": 32.66
+        "defence": 2.24
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -658,10 +598,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 4
+        "unclassified": 1
       },
       "classified_events": 0,
-      "unclassified_events": 4,
+      "unclassified_events": 1,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -912,7 +852,7 @@
       "directional_consistency": 0.0
     }
   ],
-  "event_count": 37,
+  "event_count": 32,
   "deduplication": {
     "enabled": true,
     "method": "gdelt_id_or_url_then_source_title_date_v1",
@@ -925,7 +865,7 @@
     "stance_inferred": false,
     "aggregation": "event interaction weight multiplied by normalized event-level topic salience",
     "event_topic_method_counts": {
-      "equal_legacy_topic_share_fallback": 37
+      "equal_legacy_topic_share_fallback": 32
     },
     "legacy_fallback": "events without topic_salience/topic_scores split one unit equally across their legacy topic list",
     "note": "Topic prominence does not imply support, opposition or shared policy position."
