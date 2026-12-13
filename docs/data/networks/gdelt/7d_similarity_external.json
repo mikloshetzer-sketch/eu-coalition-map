@@ -5,14 +5,6 @@
       "weight": 1
     },
     {
-      "id": "CZ",
-      "weight": 1
-    },
-    {
-      "id": "DE",
-      "weight": 1
-    },
-    {
       "id": "FR",
       "weight": 1
     },
@@ -32,11 +24,6 @@
   "edges": [
     {
       "source": "CY",
-      "target": "DE",
-      "weight": 0.707
-    },
-    {
-      "source": "CY",
       "target": "FR",
       "weight": 0.707
     },
@@ -53,32 +40,7 @@
     {
       "source": "CY",
       "target": "US",
-      "weight": 0.645
-    },
-    {
-      "source": "CZ",
-      "target": "US",
-      "weight": 0.41
-    },
-    {
-      "source": "DE",
-      "target": "FR",
-      "weight": 1.0
-    },
-    {
-      "source": "DE",
-      "target": "NL",
-      "weight": 1.0
-    },
-    {
-      "source": "DE",
-      "target": "TR",
       "weight": 0.707
-    },
-    {
-      "source": "DE",
-      "target": "US",
-      "weight": 0.912
     },
     {
       "source": "FR",
@@ -93,7 +55,7 @@
     {
       "source": "FR",
       "target": "US",
-      "weight": 0.912
+      "weight": 1.0
     },
     {
       "source": "NL",
@@ -103,15 +65,15 @@
     {
       "source": "NL",
       "target": "US",
-      "weight": 0.912
+      "weight": 1.0
     },
     {
       "source": "TR",
       "target": "US",
-      "weight": 0.645
+      "weight": 0.707
     }
   ],
-  "event_count": 5,
+  "event_count": 3,
   "mode": "external",
   "method": "topic_salience_cosine_similarity_v2",
   "semantic_dimension": "salience_similarity",
