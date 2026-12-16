@@ -2,7 +2,7 @@
   "layer": "gdelt",
   "mode": "internal",
   "window_days": 7,
-  "pair_count": 0,
+  "pair_count": 1,
   "country_count": 2,
   "weights": {
     "direct": 0.5,
@@ -31,27 +31,76 @@
     "zero": "neutral_or_balanced",
     "positive": "cooperative"
   },
-  "pairs": [],
+  "pairs": [
+    {
+      "source": "FI",
+      "target": "FR",
+      "score": 50.0,
+      "band": "medium",
+      "direct_score": 0.0,
+      "similarity_score": 100.0,
+      "topic_score": 100.0,
+      "direct_weight": 0.0,
+      "similarity_weight": 1.0,
+      "score_meaning": "interaction_policy_affinity"
+    }
+  ],
   "by_country": [
     {
-      "country": "DE",
-      "relationship_count": 0,
-      "average_score": 0.0,
-      "strongest_partner": null,
-      "strongest_score": null,
-      "top_partners": []
+      "country": "FI",
+      "relationship_count": 1,
+      "average_score": 50.0,
+      "strongest_partner": "FR",
+      "strongest_score": 50.0,
+      "top_partners": [
+        {
+          "partner": "FR",
+          "score": 50.0,
+          "band": "medium",
+          "direct_score": 0.0,
+          "similarity_score": 100.0,
+          "topic_score": 100.0,
+          "semantic_relationship_score": null,
+          "dominant_relation": "unclassified",
+          "relationship_label": "unclassified",
+          "assessed_relationship": "unclassified",
+          "observed_relationship_label": "unclassified",
+          "evidence_level": "none",
+          "evidence_sufficient": false,
+          "relationship_confidence": null,
+          "classification_coverage": 0.0
+        }
+      ]
     },
     {
       "country": "FR",
-      "relationship_count": 0,
-      "average_score": 0.0,
-      "strongest_partner": null,
-      "strongest_score": null,
-      "top_partners": []
+      "relationship_count": 1,
+      "average_score": 50.0,
+      "strongest_partner": "FI",
+      "strongest_score": 50.0,
+      "top_partners": [
+        {
+          "partner": "FI",
+          "score": 50.0,
+          "band": "medium",
+          "direct_score": 0.0,
+          "similarity_score": 100.0,
+          "topic_score": 100.0,
+          "semantic_relationship_score": null,
+          "dominant_relation": "unclassified",
+          "relationship_label": "unclassified",
+          "assessed_relationship": "unclassified",
+          "observed_relationship_label": "unclassified",
+          "evidence_level": "none",
+          "evidence_sufficient": false,
+          "relationship_confidence": null,
+          "classification_coverage": 0.0
+        }
+      ]
     }
   ],
   "current": {
-    "event_count": 2,
-    "graph_event_count": 2
+    "event_count": 3,
+    "graph_event_count": 3
   }
 }
