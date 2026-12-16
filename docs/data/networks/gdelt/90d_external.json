@@ -26,7 +26,7 @@
     },
     {
       "id": "DE",
-      "weight": 24.12
+      "weight": 26.09
     },
     {
       "id": "DK",
@@ -46,19 +46,19 @@
     },
     {
       "id": "FR",
-      "weight": 79.58
+      "weight": 81.58
     },
     {
       "id": "GB",
-      "weight": 162.54
+      "weight": 164.51
     },
     {
       "id": "GR",
-      "weight": 14.34
+      "weight": 9.3
     },
     {
       "id": "HU",
-      "weight": 5.4
+      "weight": 2.6
     },
     {
       "id": "IE",
@@ -110,7 +110,7 @@
     },
     {
       "id": "US",
-      "weight": 186.61
+      "weight": 180.77
     }
   ],
   "edges": [
@@ -598,11 +598,11 @@
     {
       "source": "DE",
       "target": "GB",
-      "weight": 4.32,
-      "interaction_weight": 4.32,
-      "interaction_count": 2,
+      "weight": 6.29,
+      "interaction_weight": 6.29,
+      "interaction_count": 3,
       "topics": {
-        "defence": 4.32
+        "defence": 6.29
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -613,10 +613,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 2
+        "unclassified": 3
       },
       "classified_events": 0,
-      "unclassified_events": 2,
+      "unclassified_events": 3,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -1025,13 +1025,14 @@
     {
       "source": "FR",
       "target": "US",
-      "weight": 40.6,
-      "interaction_weight": 40.6,
-      "interaction_count": 10,
+      "weight": 42.6,
+      "interaction_weight": 42.6,
+      "interaction_count": 11,
       "topics": {
         "defence": 25.9,
-        "trade": 11.1,
-        "rule_of_law": 3.6
+        "trade": 12.1,
+        "rule_of_law": 3.6,
+        "fiscal": 1.0
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -1042,10 +1043,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 10
+        "unclassified": 11
       },
       "classified_events": 0,
-      "unclassified_events": 10,
+      "unclassified_events": 11,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -1270,11 +1271,11 @@
     {
       "source": "GR",
       "target": "US",
-      "weight": 12.94,
-      "interaction_weight": 12.94,
-      "interaction_count": 3,
+      "weight": 7.9,
+      "interaction_weight": 7.9,
+      "interaction_count": 2,
       "topics": {
-        "defence": 12.94
+        "defence": 7.9
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -1285,10 +1286,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 3
+        "unclassified": 2
       },
       "classified_events": 0,
-      "unclassified_events": 3,
+      "unclassified_events": 2,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -1300,11 +1301,11 @@
     {
       "source": "HU",
       "target": "US",
-      "weight": 5.4,
-      "interaction_weight": 5.4,
-      "interaction_count": 3,
+      "weight": 2.6,
+      "interaction_weight": 2.6,
+      "interaction_count": 1,
       "topics": {
-        "defence": 5.4
+        "defence": 2.6
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -1315,10 +1316,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 3
+        "unclassified": 1
       },
       "classified_events": 0,
-      "unclassified_events": 3,
+      "unclassified_events": 1,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -1575,7 +1576,7 @@
       "directional_consistency": 0.0
     }
   ],
-  "event_count": 149,
+  "event_count": 146,
   "deduplication": {
     "enabled": true,
     "method": "gdelt_id_or_url_then_source_title_date_v1",
@@ -1588,7 +1589,7 @@
     "stance_inferred": false,
     "aggregation": "event interaction weight multiplied by normalized event-level topic salience",
     "event_topic_method_counts": {
-      "equal_legacy_topic_share_fallback": 149
+      "equal_legacy_topic_share_fallback": 146
     },
     "legacy_fallback": "events without topic_salience/topic_scores split one unit equally across their legacy topic list",
     "note": "Topic prominence does not imply support, opposition or shared policy position."
