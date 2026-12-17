@@ -6,7 +6,7 @@
     },
     {
       "id": "BE",
-      "weight": 25.45
+      "weight": 23.15
     },
     {
       "id": "BG",
@@ -46,11 +46,11 @@
     },
     {
       "id": "FR",
-      "weight": 87.58
+      "weight": 79.22
     },
     {
       "id": "GB",
-      "weight": 162.54
+      "weight": 160.24
     },
     {
       "id": "GR",
@@ -62,7 +62,7 @@
     },
     {
       "id": "IE",
-      "weight": 92.02
+      "weight": 93.02
     },
     {
       "id": "IT",
@@ -86,7 +86,7 @@
     },
     {
       "id": "PL",
-      "weight": 24.54
+      "weight": 16.44
     },
     {
       "id": "PT",
@@ -94,7 +94,7 @@
     },
     {
       "id": "RU",
-      "weight": 31.33
+      "weight": 22.97
     },
     {
       "id": "SE",
@@ -106,11 +106,11 @@
     },
     {
       "id": "UA",
-      "weight": 22.42
+      "weight": 14.32
     },
     {
       "id": "US",
-      "weight": 180.31
+      "weight": 181.31
     }
   ],
   "edges": [
@@ -147,11 +147,11 @@
     {
       "source": "BE",
       "target": "GB",
-      "weight": 22.78,
-      "interaction_weight": 22.78,
-      "interaction_count": 5,
+      "weight": 20.48,
+      "interaction_weight": 20.48,
+      "interaction_count": 4,
       "topics": {
-        "defence": 22.78
+        "defence": 20.48
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -162,10 +162,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 5
+        "unclassified": 4
       },
       "classified_events": 0,
-      "unclassified_events": 5,
+      "unclassified_events": 4,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -966,36 +966,6 @@
     },
     {
       "source": "FR",
-      "target": "RU",
-      "weight": 8.36,
-      "interaction_weight": 8.36,
-      "interaction_count": 1,
-      "topics": {
-        "rule_of_law": 8.36
-      },
-      "relationship_score": null,
-      "dominant_relation": "unclassified",
-      "observed_relationship_label": "unclassified",
-      "relationship_confidence": null,
-      "relationship_counts": {
-        "cooperative": 0,
-        "conflictual": 0,
-        "neutral": 0,
-        "mixed": 0,
-        "unclassified": 1
-      },
-      "classified_events": 0,
-      "unclassified_events": 1,
-      "classification_coverage": 0.0,
-      "relationship_label": "unclassified",
-      "assessed_relationship": "unclassified",
-      "evidence_status": "no_classified_evidence",
-      "evidence_level": "none",
-      "evidence_sufficient": false,
-      "directional_consistency": 0.0
-    },
-    {
-      "source": "FR",
       "target": "UA",
       "weight": 4.6,
       "interaction_weight": 4.6,
@@ -1332,11 +1302,11 @@
     {
       "source": "IE",
       "target": "US",
-      "weight": 7.4,
-      "interaction_weight": 7.4,
-      "interaction_count": 3,
+      "weight": 8.4,
+      "interaction_weight": 8.4,
+      "interaction_count": 4,
       "topics": {
-        "defence": 3.7,
+        "defence": 4.7,
         "trade": 3.7
       },
       "relationship_score": null,
@@ -1348,10 +1318,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 3
+        "unclassified": 4
       },
       "classified_events": 0,
-      "unclassified_events": 3,
+      "unclassified_events": 4,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -1486,37 +1456,6 @@
     },
     {
       "source": "PL",
-      "target": "UA",
-      "weight": 8.1,
-      "interaction_weight": 8.1,
-      "interaction_count": 2,
-      "topics": {
-        "defence": 4.05,
-        "ukraine_russia": 4.05
-      },
-      "relationship_score": null,
-      "dominant_relation": "unclassified",
-      "observed_relationship_label": "unclassified",
-      "relationship_confidence": null,
-      "relationship_counts": {
-        "cooperative": 0,
-        "conflictual": 0,
-        "neutral": 0,
-        "mixed": 0,
-        "unclassified": 2
-      },
-      "classified_events": 0,
-      "unclassified_events": 2,
-      "classification_coverage": 0.0,
-      "relationship_label": "unclassified",
-      "assessed_relationship": "unclassified",
-      "evidence_status": "no_classified_evidence",
-      "evidence_level": "none",
-      "evidence_sufficient": false,
-      "directional_consistency": 0.0
-    },
-    {
-      "source": "PL",
       "target": "US",
       "weight": 10.74,
       "interaction_weight": 10.74,
@@ -1577,7 +1516,7 @@
       "directional_consistency": 0.0
     }
   ],
-  "event_count": 147,
+  "event_count": 144,
   "deduplication": {
     "enabled": true,
     "method": "gdelt_id_or_url_then_source_title_date_v1",
@@ -1590,7 +1529,7 @@
     "stance_inferred": false,
     "aggregation": "event interaction weight multiplied by normalized event-level topic salience",
     "event_topic_method_counts": {
-      "equal_legacy_topic_share_fallback": 147
+      "equal_legacy_topic_share_fallback": 144
     },
     "legacy_fallback": "events without topic_salience/topic_scores split one unit equally across their legacy topic list",
     "note": "Topic prominence does not imply support, opposition or shared policy position."
