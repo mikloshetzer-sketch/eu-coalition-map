@@ -45,6 +45,10 @@
       "weight": 1
     },
     {
+      "id": "IT",
+      "weight": 1
+    },
+    {
       "id": "MT",
       "weight": 1
     },
@@ -66,6 +70,11 @@
       "source": "BG",
       "target": "ES",
       "weight": 0.244
+    },
+    {
+      "source": "BG",
+      "target": "IE",
+      "weight": 0.387
     },
     {
       "source": "BG",
@@ -100,7 +109,7 @@
     {
       "source": "CY",
       "target": "FR",
-      "weight": 0.969
+      "weight": 0.848
     },
     {
       "source": "CY",
@@ -110,7 +119,7 @@
     {
       "source": "CY",
       "target": "IE",
-      "weight": 0.979
+      "weight": 0.795
     },
     {
       "source": "CY",
@@ -131,6 +140,21 @@
       "source": "CZ",
       "target": "DK",
       "weight": 0.562
+    },
+    {
+      "source": "CZ",
+      "target": "FR",
+      "weight": 0.49
+    },
+    {
+      "source": "CZ",
+      "target": "IE",
+      "weight": 0.436
+    },
+    {
+      "source": "CZ",
+      "target": "IT",
+      "weight": 1.0
     },
     {
       "source": "DE",
@@ -155,7 +179,7 @@
     {
       "source": "DE",
       "target": "FR",
-      "weight": 0.99
+      "weight": 0.866
     },
     {
       "source": "DE",
@@ -165,7 +189,7 @@
     {
       "source": "DE",
       "target": "IE",
-      "weight": 1.0
+      "weight": 0.812
     },
     {
       "source": "DE",
@@ -200,7 +224,7 @@
     {
       "source": "DK",
       "target": "FR",
-      "weight": 0.818
+      "weight": 0.992
     },
     {
       "source": "DK",
@@ -210,7 +234,12 @@
     {
       "source": "DK",
       "target": "IE",
-      "weight": 0.827
+      "weight": 0.917
+    },
+    {
+      "source": "DK",
+      "target": "IT",
+      "weight": 0.562
     },
     {
       "source": "DK",
@@ -240,7 +269,7 @@
     {
       "source": "EE",
       "target": "FR",
-      "weight": 0.7
+      "weight": 0.612
     },
     {
       "source": "EE",
@@ -250,7 +279,7 @@
     {
       "source": "EE",
       "target": "IE",
-      "weight": 0.707
+      "weight": 0.574
     },
     {
       "source": "EE",
@@ -275,7 +304,7 @@
     {
       "source": "ES",
       "target": "FR",
-      "weight": 0.995
+      "weight": 0.864
     },
     {
       "source": "ES",
@@ -285,7 +314,7 @@
     {
       "source": "ES",
       "target": "IE",
-      "weight": 0.97
+      "weight": 0.882
     },
     {
       "source": "ES",
@@ -310,7 +339,7 @@
     {
       "source": "FI",
       "target": "FR",
-      "weight": 0.99
+      "weight": 0.866
     },
     {
       "source": "FI",
@@ -320,7 +349,7 @@
     {
       "source": "FI",
       "target": "IE",
-      "weight": 1.0
+      "weight": 0.812
     },
     {
       "source": "FI",
@@ -340,32 +369,37 @@
     {
       "source": "FR",
       "target": "HU",
-      "weight": 0.99
+      "weight": 0.866
     },
     {
       "source": "FR",
       "target": "IE",
-      "weight": 0.99
+      "weight": 0.955
+    },
+    {
+      "source": "FR",
+      "target": "IT",
+      "weight": 0.49
     },
     {
       "source": "FR",
       "target": "MT",
-      "weight": 0.99
+      "weight": 0.866
     },
     {
       "source": "FR",
       "target": "NL",
-      "weight": 0.99
+      "weight": 0.866
     },
     {
       "source": "FR",
       "target": "PL",
-      "weight": 0.99
+      "weight": 0.866
     },
     {
       "source": "HU",
       "target": "IE",
-      "weight": 1.0
+      "weight": 0.812
     },
     {
       "source": "HU",
@@ -384,18 +418,28 @@
     },
     {
       "source": "IE",
+      "target": "IT",
+      "weight": 0.436
+    },
+    {
+      "source": "IE",
       "target": "MT",
-      "weight": 1.0
+      "weight": 0.812
     },
     {
       "source": "IE",
       "target": "NL",
-      "weight": 1.0
+      "weight": 0.812
     },
     {
       "source": "IE",
       "target": "PL",
-      "weight": 1.0
+      "weight": 0.812
+    },
+    {
+      "source": "IE",
+      "target": "SE",
+      "weight": 0.387
     },
     {
       "source": "MT",
@@ -413,7 +457,7 @@
       "weight": 1.0
     }
   ],
-  "event_count": 24,
+  "event_count": 30,
   "mode": "internal",
   "method": "topic_salience_cosine_similarity_v2",
   "semantic_dimension": "salience_similarity",
