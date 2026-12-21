@@ -17,7 +17,15 @@
       "weight": 1
     },
     {
+      "id": "GR",
+      "weight": 1
+    },
+    {
       "id": "IE",
+      "weight": 1
+    },
+    {
+      "id": "PL",
       "weight": 1
     },
     {
@@ -43,13 +51,23 @@
     },
     {
       "source": "CN",
+      "target": "GR",
+      "weight": 1.0
+    },
+    {
+      "source": "CN",
       "target": "IE",
       "weight": 0.772
     },
     {
       "source": "CN",
+      "target": "PL",
+      "weight": 1.0
+    },
+    {
+      "source": "CN",
       "target": "US",
-      "weight": 0.935
+      "weight": 0.971
     },
     {
       "source": "FI",
@@ -63,17 +81,32 @@
     },
     {
       "source": "FI",
+      "target": "GR",
+      "weight": 1.0
+    },
+    {
+      "source": "FI",
       "target": "IE",
       "weight": 0.772
     },
     {
       "source": "FI",
+      "target": "PL",
+      "weight": 1.0
+    },
+    {
+      "source": "FI",
       "target": "US",
-      "weight": 0.935
+      "weight": 0.971
     },
     {
       "source": "FR",
       "target": "GB",
+      "weight": 1.0
+    },
+    {
+      "source": "FR",
+      "target": "GR",
       "weight": 1.0
     },
     {
@@ -83,8 +116,18 @@
     },
     {
       "source": "FR",
+      "target": "PL",
+      "weight": 1.0
+    },
+    {
+      "source": "FR",
       "target": "US",
-      "weight": 0.935
+      "weight": 0.971
+    },
+    {
+      "source": "GB",
+      "target": "GR",
+      "weight": 1.0
     },
     {
       "source": "GB",
@@ -93,16 +136,46 @@
     },
     {
       "source": "GB",
+      "target": "PL",
+      "weight": 1.0
+    },
+    {
+      "source": "GB",
       "target": "US",
-      "weight": 0.935
+      "weight": 0.971
+    },
+    {
+      "source": "GR",
+      "target": "IE",
+      "weight": 0.772
+    },
+    {
+      "source": "GR",
+      "target": "PL",
+      "weight": 1.0
+    },
+    {
+      "source": "GR",
+      "target": "US",
+      "weight": 0.971
+    },
+    {
+      "source": "IE",
+      "target": "PL",
+      "weight": 0.772
     },
     {
       "source": "IE",
       "target": "US",
-      "weight": 0.947
+      "weight": 0.902
+    },
+    {
+      "source": "PL",
+      "target": "US",
+      "weight": 0.971
     }
   ],
-  "event_count": 12,
+  "event_count": 17,
   "mode": "external",
   "method": "topic_salience_cosine_similarity_v2",
   "semantic_dimension": "salience_similarity",
