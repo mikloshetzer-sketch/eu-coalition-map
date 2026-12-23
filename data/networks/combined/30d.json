@@ -38,11 +38,11 @@
     },
     {
       "id": "GR",
-      "weight": 6.34
+      "weight": 9.24
     },
     {
       "id": "IE",
-      "weight": 22.63
+      "weight": 25.23
     },
     {
       "id": "IT",
@@ -70,7 +70,7 @@
     },
     {
       "id": "US",
-      "weight": 37.24
+      "weight": 42.74
     }
   ],
   "edges": [
@@ -530,11 +530,12 @@
     {
       "source": "GR",
       "target": "US",
-      "weight": 3.1,
-      "interaction_weight": 3.1,
-      "interaction_count": 1,
+      "weight": 6.0,
+      "interaction_weight": 6.0,
+      "interaction_count": 2,
       "topics": {
-        "defence": 3.1
+        "defence": 3.1,
+        "rule_of_law": 2.9
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -545,10 +546,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 1
+        "unclassified": 2
       },
       "classified_events": 0,
-      "unclassified_events": 1,
+      "unclassified_events": 2,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -591,12 +592,12 @@
     {
       "source": "IE",
       "target": "US",
-      "weight": 4.82,
-      "interaction_weight": 4.82,
-      "interaction_count": 2,
+      "weight": 7.42,
+      "interaction_weight": 7.42,
+      "interaction_count": 3,
       "topics": {
         "trade": 3.82,
-        "defence": 1.0
+        "defence": 3.6
       },
       "relationship_score": null,
       "dominant_relation": "unclassified",
@@ -607,10 +608,10 @@
         "conflictual": 0,
         "neutral": 0,
         "mixed": 0,
-        "unclassified": 2
+        "unclassified": 3
       },
       "classified_events": 0,
-      "unclassified_events": 2,
+      "unclassified_events": 3,
       "classification_coverage": 0.0,
       "relationship_label": "unclassified",
       "assessed_relationship": "unclassified",
@@ -740,7 +741,7 @@
       "directional_consistency": 0.0
     }
   ],
-  "event_count": 31,
+  "event_count": 33,
   "deduplication": {
     "enabled": true,
     "method": "gdelt_id_or_url_then_source_title_date_v1",
@@ -753,7 +754,7 @@
     "stance_inferred": false,
     "aggregation": "event interaction weight multiplied by normalized event-level topic salience",
     "event_topic_method_counts": {
-      "equal_legacy_topic_share_fallback": 31
+      "equal_legacy_topic_share_fallback": 33
     },
     "legacy_fallback": "events without topic_salience/topic_scores split one unit equally across their legacy topic list",
     "note": "Topic prominence does not imply support, opposition or shared policy position."
