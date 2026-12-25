@@ -1,10 +1,6 @@
 {
   "nodes": [
     {
-      "id": "FI",
-      "weight": 1
-    },
-    {
       "id": "FR",
       "weight": 1
     },
@@ -25,6 +21,10 @@
       "weight": 1
     },
     {
+      "id": "NL",
+      "weight": 1
+    },
+    {
       "id": "PL",
       "weight": 1
     },
@@ -39,46 +39,6 @@
   ],
   "edges": [
     {
-      "source": "FI",
-      "target": "FR",
-      "weight": 1.0
-    },
-    {
-      "source": "FI",
-      "target": "GB",
-      "weight": 1.0
-    },
-    {
-      "source": "FI",
-      "target": "GR",
-      "weight": 0.73
-    },
-    {
-      "source": "FI",
-      "target": "IE",
-      "weight": 0.853
-    },
-    {
-      "source": "FI",
-      "target": "IT",
-      "weight": 1.0
-    },
-    {
-      "source": "FI",
-      "target": "PL",
-      "weight": 1.0
-    },
-    {
-      "source": "FI",
-      "target": "UA",
-      "weight": 1.0
-    },
-    {
-      "source": "FI",
-      "target": "US",
-      "weight": 0.978
-    },
-    {
       "source": "FR",
       "target": "GB",
       "weight": 1.0
@@ -100,6 +60,11 @@
     },
     {
       "source": "FR",
+      "target": "NL",
+      "weight": 1.0
+    },
+    {
+      "source": "FR",
       "target": "PL",
       "weight": 1.0
     },
@@ -111,7 +76,7 @@
     {
       "source": "FR",
       "target": "US",
-      "weight": 0.978
+      "weight": 0.96
     },
     {
       "source": "GB",
@@ -130,6 +95,11 @@
     },
     {
       "source": "GB",
+      "target": "NL",
+      "weight": 1.0
+    },
+    {
+      "source": "GB",
       "target": "PL",
       "weight": 1.0
     },
@@ -141,7 +111,7 @@
     {
       "source": "GB",
       "target": "US",
-      "weight": 0.978
+      "weight": 0.96
     },
     {
       "source": "GR",
@@ -155,6 +125,11 @@
     },
     {
       "source": "GR",
+      "target": "NL",
+      "weight": 0.73
+    },
+    {
+      "source": "GR",
       "target": "PL",
       "weight": 0.73
     },
@@ -166,7 +141,7 @@
     {
       "source": "GR",
       "target": "US",
-      "weight": 0.8
+      "weight": 0.817
     },
     {
       "source": "IE",
@@ -175,6 +150,11 @@
     },
     {
       "source": "IE",
+      "target": "NL",
+      "weight": 0.853
+    },
+    {
+      "source": "IE",
       "target": "PL",
       "weight": 0.853
     },
@@ -186,7 +166,12 @@
     {
       "source": "IE",
       "target": "US",
-      "weight": 0.921
+      "weight": 0.935
+    },
+    {
+      "source": "IT",
+      "target": "NL",
+      "weight": 1.0
     },
     {
       "source": "IT",
@@ -201,7 +186,22 @@
     {
       "source": "IT",
       "target": "US",
-      "weight": 0.978
+      "weight": 0.96
+    },
+    {
+      "source": "NL",
+      "target": "PL",
+      "weight": 1.0
+    },
+    {
+      "source": "NL",
+      "target": "UA",
+      "weight": 1.0
+    },
+    {
+      "source": "NL",
+      "target": "US",
+      "weight": 0.96
     },
     {
       "source": "PL",
@@ -211,12 +211,12 @@
     {
       "source": "PL",
       "target": "US",
-      "weight": 0.978
+      "weight": 0.96
     },
     {
       "source": "UA",
       "target": "US",
-      "weight": 0.978
+      "weight": 0.96
     }
   ],
   "event_count": 17,
