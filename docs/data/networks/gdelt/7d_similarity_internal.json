@@ -1,6 +1,10 @@
 {
   "nodes": [
     {
+      "id": "DE",
+      "weight": 1
+    },
+    {
       "id": "ES",
       "weight": 1
     },
@@ -23,13 +27,34 @@
     {
       "id": "NL",
       "weight": 1
-    },
-    {
-      "id": "PL",
-      "weight": 1
     }
   ],
   "edges": [
+    {
+      "source": "DE",
+      "target": "ES",
+      "weight": 1.0
+    },
+    {
+      "source": "DE",
+      "target": "FR",
+      "weight": 1.0
+    },
+    {
+      "source": "DE",
+      "target": "IE",
+      "weight": 1.0
+    },
+    {
+      "source": "DE",
+      "target": "IT",
+      "weight": 1.0
+    },
+    {
+      "source": "DE",
+      "target": "NL",
+      "weight": 1.0
+    },
     {
       "source": "ES",
       "target": "FR",
@@ -37,43 +62,28 @@
     },
     {
       "source": "ES",
-      "target": "GR",
-      "weight": 0.909
-    },
-    {
-      "source": "ES",
       "target": "IE",
-      "weight": 0.874
+      "weight": 1.0
     },
     {
       "source": "ES",
       "target": "IT",
-      "weight": 0.917
+      "weight": 1.0
     },
     {
       "source": "ES",
       "target": "NL",
       "weight": 1.0
-    },
-    {
-      "source": "ES",
-      "target": "PL",
-      "weight": 1.0
-    },
-    {
-      "source": "FR",
-      "target": "GR",
-      "weight": 0.909
     },
     {
       "source": "FR",
       "target": "IE",
-      "weight": 0.874
+      "weight": 1.0
     },
     {
       "source": "FR",
       "target": "IT",
-      "weight": 0.917
+      "weight": 1.0
     },
     {
       "source": "FR",
@@ -81,62 +91,22 @@
       "weight": 1.0
     },
     {
-      "source": "FR",
-      "target": "PL",
+      "source": "IE",
+      "target": "IT",
       "weight": 1.0
     },
     {
-      "source": "GR",
-      "target": "IE",
-      "weight": 0.795
-    },
-    {
-      "source": "GR",
-      "target": "IT",
-      "weight": 0.834
-    },
-    {
-      "source": "GR",
-      "target": "NL",
-      "weight": 0.909
-    },
-    {
-      "source": "GR",
-      "target": "PL",
-      "weight": 0.909
-    },
-    {
-      "source": "IE",
-      "target": "IT",
-      "weight": 0.995
-    },
-    {
       "source": "IE",
       "target": "NL",
-      "weight": 0.874
-    },
-    {
-      "source": "IE",
-      "target": "PL",
-      "weight": 0.874
+      "weight": 1.0
     },
     {
       "source": "IT",
       "target": "NL",
-      "weight": 0.917
-    },
-    {
-      "source": "IT",
-      "target": "PL",
-      "weight": 0.917
-    },
-    {
-      "source": "NL",
-      "target": "PL",
       "weight": 1.0
     }
   ],
-  "event_count": 11,
+  "event_count": 9,
   "mode": "internal",
   "method": "topic_salience_cosine_similarity_v2",
   "semantic_dimension": "salience_similarity",
